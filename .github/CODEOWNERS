@@ -1,0 +1,9 @@
+# Require the original creator's review for changes to authorship, story, and licenses.
+README.md @aykor1337-ux
+LICENSE @aykor1337-ux
+LICENSE-CONTENT.md @aykor1337-ux
+CONTRIBUTING.md @aykor1337-ux
+.github/CODEOWNERS @aykor1337-ux
+docs/CANON.md @aykor1337-ux
+story/ORIGINAL_STORY_AR.md @aykor1337-ux
+src/creatorCredit.ts @aykor1337-ux

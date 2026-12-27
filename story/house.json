@@ -1,0 +1,2819 @@
+{
+  "scenes": [
+    {
+      "title": [
+        "دار القمر الأخير · البوابة",
+        "House of the Last Moon · Gate"
+      ],
+      "chapter": 2,
+      "art": "clock-0",
+      "goals": [
+        [
+          "تحدثي إلى صاحب الضحكة",
+          "Find the source of the laughter"
+        ],
+        [
+          "استعيدي شهادات الحراس",
+          "Recover the watchmen’s testimony"
+        ],
+        [
+          "قارني السجل بالرمل",
+          "Compare the record and the sand"
+        ],
+        [
+          "افتحي تجويف المفتاح",
+          "Open the key recess"
+        ],
+        [
+          "اعبري البوابة",
+          "Cross the threshold"
+        ]
+      ],
+      "entry": [
+        [
+          "qamar",
+          "حسناً… هذا ليس منزلي بالتأكيد.",
+          "Well… this certainly isn’t home."
+        ],
+        [
+          "nimr",
+          "يا لها من ملاحظة عبقرية!",
+          "A dazzling deduction!"
+        ]
+      ],
+      "spots": [
+        {
+          "id": "ledger",
+          "name": [
+            "ورقة المصباح",
+            "Lamp ledger"
+          ],
+          "x": 347,
+          "y": 600,
+          "w": 245,
+          "h": 300,
+          "note": [
+            "اختبار ليلة البدر • اليسار قال «القمر مكتمل». الوسط قال «القمر ناقص». اليمين كرّر الجملة الأخيرة وغيّر كلمة. لطخة حبر تحجب الأسماء.",
+            "Full moon test • Left said “The moon is full.” Centre said “The moon is waning.” Right repeated the last sentence, changing one word. Ink covers the names."
+          ]
+        },
+        {
+          "id": "nimr",
+          "name": [
+            "نِمر",
+            "Nimr"
+          ],
+          "x": 615,
+          "y": 535,
+          "w": 245,
+          "h": 300,
+          "actor": "nimr",
+          "height": 358,
+          "lines": [
+            [
+              "qamar",
+              "من أنت؟",
+              "Who are you?"
+            ],
+            [
+              "nimr",
+              "نِمر. أعظم مخلوق عرفته هذه الدار.",
+              "Nimr. The greatest being this House has ever known."
+            ],
+            [
+              "qamar",
+              "كم مخلوقاً تعرف؟",
+              "How many have you met?"
+            ],
+            [
+              "nimr",
+              "هذا سؤال غير محترم. هل تريدين الدخول؟",
+              "How rude. Are you coming in?"
+            ],
+            [
+              "qamar",
+              "أريد العودة إلى منزلي.",
+              "I want to go home."
+            ],
+            [
+              "nimr",
+              "إذن ادخلي. باب العودة أعلى برج الساعة، عليه ستة أختام. كلّ ختم شيء نسيه أحدنا.",
+              "Then come in. The way home lies atop the clock tower. Six seals bar it, one for each thing someone here forgot."
+            ],
+            [
+              "qamar",
+              "أدخل كي أخرج؟",
+              "I have to come in to get out?"
+            ],
+            [
+              "nimr",
+              "أهلاً بك في عالمنا.",
+              "Welcome to our world."
+            ]
+          ]
+        },
+        {
+          "id": "faces",
+          "name": [
+            "الوجوه الثلاثة",
+            "Three faces"
+          ],
+          "x": 1055,
+          "y": 468,
+          "w": 440,
+          "h": 300,
+          "board": "faces",
+          "needs": [
+            "ledger",
+            "nimr",
+            "sand"
+          ],
+          "after": [
+            [
+              "nimr",
+              "مثير للاهتمام. ربما أنتِ أقل إزعاجاً مما توقعت.",
+              "Interesting. Perhaps you’re less annoying than I expected."
+            ],
+            [
+              "qamar",
+              "وأنت أكثر إزعاجاً مما توقعت.",
+              "And you’re more annoying than I expected."
+            ],
+            [
+              "qamar",
+              "على المفتاح أثر سهم يشير إلى أعلى، وتحته أربعة أسنان.",
+              "There’s an arrow pointing up on the key, and four teeth beneath it."
+            ]
+          ]
+        },
+        {
+          "id": "pass",
+          "name": [
+            "البوابة",
+            "Threshold"
+          ],
+          "x": 1400,
+          "y": 722,
+          "w": 245,
+          "h": 300,
+          "exit": true,
+          "needs": [
+            "faces"
+          ],
+          "lines": [
+            [
+              "narrator",
+              "دار القمر الأخير — هنا نتذكر ما حاولنا نسيانه.",
+              "House of the Last Moon — Here we remember what we tried to forget."
+            ]
+          ]
+        },
+        {
+          "id": "sand",
+          "name": [
+            "ساعة الرمل",
+            "Hourglass"
+          ],
+          "x": 1735,
+          "y": 450,
+          "w": 245,
+          "h": 300,
+          "note": [
+            "الماضي لا يحرّف ما رآه. المستقبل يقلب الحقيقة. الحاضر صدى يبدّل كلمة أو يحذفها. عند توقف الرمل بقي الفم الأيمن وحده يتحرك. نقش على القاعدة «ربع دورة عكس الساعة لكل محور تالٍ».",
+            "The past never distorts what it saw. The future reverses the truth. The present echoes, changing or dropping one word. When the sand stopped, only the right mouth moved. The base reads “A quarter turn counterclockwise per successive axle.”"
+          ]
+        }
+      ],
+      "reward": [
+        "مفتاح الحراس",
+        "Watchmen’s key"
+      ],
+      "journal": [
+        "سهم المفتاح يشير إلى الأعلى.",
+        "The key’s arrow points up."
+      ]
+    },
+    {
+      "title": [
+        "ساحة الساعات",
+        "Court of Clocks"
+      ],
+      "chapter": 2,
+      "art": "clock-1",
+      "goals": [
+        [
+          "من يصارع البخار؟",
+          "Who’s wrestling with steam?"
+        ],
+        [
+          "افحصي ورشة الساعات",
+          "Inspect the clock shop"
+        ],
+        [
+          "أعيدي الحركة إلى الساعة",
+          "Restart the clock"
+        ],
+        [
+          "اقتربي من البرج",
+          "Approach the tower"
+        ]
+      ],
+      "reward": [
+        "المحاولة · بَرن",
+        "Attempt · Bern"
+      ],
+      "journal": [
+        "الخطأ لا يحدّد من أكون.",
+        "A mistake does not define me."
+      ],
+      "spots": [
+        {
+          "id": "bench",
+          "name": [
+            "منضدة الصانع",
+            "Workbench"
+          ],
+          "x": 267,
+          "y": 598,
+          "w": 245,
+          "h": 300,
+          "note": [
+            "أقرأ نصف القطر بعدد الأسنان من المحور إلى الحافة. يلتقي ترسان إذا ساوت المسافة مجموع نصفيهما. على المسطرة من اليسار ٨ ثم ٧ ثم ٦. يبدأ التوقيت بسهم مفتاح البوابة، ويتبع نقش ساعة الرمل.",
+            "Radius is counted in teeth from hub to rim. Two gears mesh when their radii add up to the spacing. Left to right the gaps measure 8, 7, 6. Timing begins at the gate key’s arrow and follows the hourglass inscription."
+          ]
+        },
+        {
+          "id": "bern",
+          "name": [
+            "بَرن",
+            "Bern"
+          ],
+          "x": 673,
+          "y": 682,
+          "w": 245,
+          "h": 300,
+          "actor": "bern",
+          "height": 397,
+          "lines": [
+            [
+              "bern",
+              "لا، لا، لا! حسبت كل شيء!",
+              "No, no, no! I accounted for everything!"
+            ],
+            [
+              "qamar",
+              "هل أنت بخير؟",
+              "Are you all right?"
+            ],
+            [
+              "bern",
+              "أنا بخير. الآلة هي التي لا تتمتع بالأدب.",
+              "I’m fine. My machine has no manners."
+            ],
+            [
+              "qamar",
+              "أحتاج إلى مصعد البرج.",
+              "I need the tower lift."
+            ],
+            [
+              "bern",
+              "تديره الساعة المركزية. قبل ثلاثين سنة صنعت ساعة لأصدقائي… وتوقفت في أهم لحظة.",
+              "The central clock drives it. Thirty years ago I made a clock for my friends… it stopped when it mattered most."
+            ],
+            [
+              "qamar",
+              "وكم ساعة صنعت بعدها؟",
+              "How many have you made since?"
+            ],
+            [
+              "bern",
+              "أصلح القديم فقط. الآلات لا تخطئ. أنا أفعل.",
+              "I only mend old ones. Machines don’t make mistakes. I do."
+            ]
+          ]
+        },
+        {
+          "id": "gears",
+          "name": [
+            "الساعة المركزية",
+            "Central clock"
+          ],
+          "x": 1180,
+          "y": 466,
+          "w": 480,
+          "h": 300,
+          "board": "gears",
+          "needs": [
+            "bench",
+            "bern"
+          ],
+          "after": [
+            [
+              "bern",
+              "أوقفيها! ذلك الصوت… ربما أخطأت مجدداً!",
+              "Stop it! That sound… I’ve made another mistake!"
+            ],
+            [
+              "qamar",
+              "انظر إليها يا بَرن.",
+              "Look at it, Bern."
+            ],
+            [
+              "bern",
+              "إنها… تعمل.",
+              "It’s… working."
+            ],
+            [
+              "qamar",
+              "من قال إنك فاشل لأن ساعة واحدة تعطلت؟",
+              "Who told you one broken clock made you a failure?"
+            ],
+            [
+              "bern",
+              "أنا. كنت أقول ذلك لنفسي. خذي ختم المحاولة. وأظنّ أن عندي فكرة لساعة جديدة.",
+              "I did. I kept telling myself that. Take the seal of Attempt. I think I have an idea for a new clock."
+            ]
+          ]
+        },
+        {
+          "id": "tower",
+          "name": [
+            "مدخل البرج",
+            "Tower arch"
+          ],
+          "x": 1696,
+          "y": 585,
+          "w": 245,
+          "h": 300,
+          "exit": true,
+          "needs": [
+            "gears"
+          ],
+          "lines": [
+            [
+              "azar",
+              "قمر! كان ينبغي أن أبقى إلى جانبك.",
+              "Qamar! I should have stayed with you."
+            ],
+            [
+              "qamar",
+              "أنت حي! هل تعرف هذا المكان؟",
+              "You’re alive! Do you know this place?"
+            ],
+            [
+              "azar",
+              "أعرفه أكثر مما أريد. إياكِ أن تصدقي كل ما يقولونه عن الباب الأخير.",
+              "Better than I’d like. Don’t believe everything they say about the last door."
+            ],
+            [
+              "qamar",
+              "لماذا؟",
+              "Why?"
+            ],
+            [
+              "azar",
+              "لأنني كنت هناك عندما صنعناه.",
+              "Because I was there when we built it."
+            ],
+            [
+              "narrator",
+              "يمرّ ظل هائل خلف نوافذ البرج. تنطفئ الساحة، ويبقى نور فضّي يتسلّل من باب المكتبة.",
+              "An immense shadow crosses the tower windows. The court goes dark. Silver light slips through the library door."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "title": [
+        "مكتبة الأشياء التي لا تُنسى",
+        "Library of Unforgotten Things"
+      ],
+      "chapter": 3,
+      "art": "library-0",
+      "goals": [
+        [
+          "ابحثي عن أمينة المكتبة",
+          "Find the librarian"
+        ],
+        [
+          "افحصي شجرة النافذة والريشة",
+          "Study the tree and the quill"
+        ],
+        [
+          "اجمعي آثار الرف",
+          "Recover the shelf marks"
+        ],
+        [
+          "أعيدي الكتب إلى زمنها",
+          "Restore the books to their time"
+        ],
+        [
+          "اعبري خلف الرف",
+          "Go behind the shelf"
+        ]
+      ],
+      "spots": [
+        {
+          "id": "tree",
+          "name": [
+            "شجرة النافذة",
+            "Window tree"
+          ],
+          "x": 198,
+          "y": 522,
+          "w": 245,
+          "h": 300,
+          "note": [
+            "نقش على الأصيص «تحت الثمرة نجمة». في الزجاج خشب الشجرة قبل زهرتها، وبين غلافي الصقيع والوردة لا مكان لكتاب، والصقيع أقدم.",
+            "The pot reads “A star beneath the fruit.” In the glass the tree precedes its blossom. No book fits between Frost and Rose, and Frost is older."
+          ]
+        },
+        {
+          "id": "eileen",
+          "name": [
+            "إيلين",
+            "Eileen"
+          ],
+          "x": 618,
+          "y": 639,
+          "w": 245,
+          "h": 300,
+          "actor": "eileen",
+          "height": 493,
+          "lines": [
+            [
+              "qamar",
+              "مرحباً.",
+              "Hello."
+            ],
+            [
+              "eileen",
+              "لا.",
+              "No."
+            ],
+            [
+              "qamar",
+              "لم أسأل شيئاً بعد.",
+              "I haven’t asked anything yet."
+            ],
+            [
+              "eileen",
+              "كنتِ ستفعلين. أنتِ أول إنسانة تدخل هنا منذ زمن. والبشر دائماً يريدون شيئاً.",
+              "You were going to. You’re the first human here in ages. Humans always want something."
+            ],
+            [
+              "qamar",
+              "أبحث عن ختم فقط.",
+              "Just a seal."
+            ],
+            [
+              "eileen",
+              "إذن كنت محقّة.",
+              "There. I was right."
+            ],
+            [
+              "qamar",
+              "لماذا تهرب الصفحات من يدي؟",
+              "Why do the pages slip away from my hands?"
+            ],
+            [
+              "eileen",
+              "تلك ذكريات. أعرف كل كلمة فيها، وكل ما سمعت في حياتي.",
+              "They’re memories. I know every word in them. Every word I’ve ever heard."
+            ],
+            [
+              "qamar",
+              "هذا يبدو رائعاً!",
+              "That sounds wonderful!"
+            ],
+            [
+              "eileen",
+              "أتحبّين تذكّر كل كلمة جرحتك؟ إلى الأبد؟",
+              "Would you remember every word that ever hurt you? Forever?"
+            ]
+          ]
+        },
+        {
+          "id": "quill",
+          "name": [
+            "ريشة الفهرس",
+            "Index quill"
+          ],
+          "x": 928,
+          "y": 559,
+          "w": 245,
+          "h": 300,
+          "note": [
+            "على سنّ الريشة «الفراشة قبل الصقيع». أربعة أغلفة لأربعة فصول من حياة شجرة. في كل عمود ذكرى فوق غلافها. تبدأ القراءة من اليسار.",
+            "The nib reads “Butterfly before Frost.” Four covers for four seasons of a tree’s life. Each column holds a memory above its cover. Read from the left."
+          ]
+        },
+        {
+          "id": "shelf",
+          "name": [
+            "رف الذكريات",
+            "Memory shelf"
+          ],
+          "x": 1400,
+          "y": 504,
+          "w": 410,
+          "h": 300,
+          "board": "shelf",
+          "needs": [
+            "tree",
+            "quill",
+            "eileen"
+          ],
+          "after": [
+            [
+              "eileen",
+              "كان طولها قدر إصبعي. ظننت أنها لن تنمو في هذا الضوء.",
+              "It was as small as my finger. I never thought it would grow in this light."
+            ],
+            [
+              "qamar",
+              "من كان يعتني بها معك؟",
+              "Who looked after it with you?"
+            ],
+            [
+              "narrator",
+              "يصمت الحبر في الريشة. يتحرّك الرفّ ويكشف ممراً تفوح منه رائحة الورق.",
+              "The quill falls still. The shelf slides back, releasing the scent of paper."
+            ]
+          ]
+        },
+        {
+          "id": "hidden",
+          "name": [
+            "الممر الفضّي",
+            "Silver passage"
+          ],
+          "x": 1775,
+          "y": 612,
+          "w": 245,
+          "h": 300,
+          "needs": [
+            "shelf"
+          ],
+          "exit": true,
+          "lines": [
+            [
+              "qamar",
+              "كل تلك الرسائل… لم تُفتح واحدة.",
+              "All those letters… not one has been opened."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "title": [
+        "غرفة الرسائل",
+        "The letter room"
+      ],
+      "chapter": 3,
+      "art": "library-1",
+      "goals": [
+        [
+          "اسألي إيلين عن الأظرف",
+          "Ask Eileen about the letters"
+        ],
+        [
+          "اقرئي ما سمحت به",
+          "Read what she offered"
+        ],
+        [
+          "أعيدي وصل الصفحات",
+          "Bind the pages"
+        ],
+        [
+          "افحصي الكتاب الأسود",
+          "Examine the black book"
+        ]
+      ],
+      "reward": [
+        "الفهم · إيلين",
+        "Understanding · Eileen"
+      ],
+      "journal": [
+        "يمكنني تذكّر الألم دون أن أجعل منه حكمي الأخير على الجميع.",
+        "I can remember pain without letting it decide what I think of everyone."
+      ],
+      "spots": [
+        {
+          "id": "letter",
+          "name": [
+            "رسالة قديمة",
+            "Old letter"
+          ],
+          "x": 245,
+          "y": 565,
+          "w": 245,
+          "h": 300,
+          "needs": [
+            "trust"
+          ],
+          "note": [
+            "«إيلين، أتذكّر يوم أخطأت. لا أطلب منك النسيان. تعلّمت من كلماتي وتمنّيت لو اعتذرت أمامك». طُرز أول طرف بريشة وآخره بوردة. بينهما قمر يلامس نجمةً قبله ومفتاحاً بعده.",
+            "“Eileen, I remember the day I hurt you. I won’t ask you to forget. I learnt from my words. I wish I could have apologised in person.” A feather marks the first stitch, a rose the last. Moon touches Star before it and Key after it."
+          ]
+        },
+        {
+          "id": "trust",
+          "name": [
+            "إيلين",
+            "Eileen"
+          ],
+          "x": 584,
+          "y": 619,
+          "w": 245,
+          "h": 300,
+          "actor": "eileen",
+          "lines": [
+            [
+              "qamar",
+              "لماذا لم تفتحيها؟",
+              "Why haven’t you opened them?"
+            ],
+            [
+              "eileen",
+              "لأنني أعرف ماذا سيقولون.",
+              "I know what they’ll say."
+            ],
+            [
+              "qamar",
+              "كيف تعرفين دون أن تقرئيها؟",
+              "How could you know without reading them?"
+            ],
+            [
+              "eileen",
+              "خذلوني من قبل. تلك كتابة صديقتي… افتحيها أنتِ، إن شئت.",
+              "They let me down before. That’s my friend’s handwriting… You may open it, if you like."
+            ]
+          ]
+        },
+        {
+          "id": "pages",
+          "name": [
+            "كتاب الصفحات المكسورة",
+            "Torn book"
+          ],
+          "x": 994,
+          "y": 418,
+          "w": 490,
+          "h": 300,
+          "board": "pages",
+          "needs": [
+            "trust",
+            "letter"
+          ],
+          "after": [
+            [
+              "eileen",
+              "اعتذار متأخر.",
+              "A late apology."
+            ],
+            [
+              "qamar",
+              "ربما. لكنه اعتذار.",
+              "Maybe. It’s still an apology."
+            ],
+            [
+              "eileen",
+              "وماذا أفعل به؟",
+              "What am I to do with it?"
+            ],
+            [
+              "qamar",
+              "لا أعرف. لكنه لا يجب أن يصبح سجناً آخر.",
+              "I don’t know. It doesn’t have to be another prison."
+            ],
+            [
+              "eileen",
+              "كنت أظن أنني أتذكّر كل شيء.",
+              "I thought I remembered everything."
+            ],
+            [
+              "qamar",
+              "تذكّر ما حدث لا يعني معرفة ما شعر به الآخر.",
+              "Remembering what happened doesn’t tell us everything the other person felt."
+            ],
+            [
+              "eileen",
+              "خذي ختم الفهم. سأقرأ الباقي بنفسي.",
+              "Take the seal of Understanding. I’ll read the rest myself."
+            ]
+          ]
+        },
+        {
+          "id": "forbidden",
+          "name": [
+            "كتاب قمر",
+            "Qamar’s book"
+          ],
+          "x": 1590,
+          "y": 410,
+          "w": 245,
+          "h": 300,
+          "exit": true,
+          "needs": [
+            "pages"
+          ],
+          "lines": [
+            [
+              "qamar",
+              "إيلين… لماذا يوجد كتاب باسمي هنا؟",
+              "Eileen… why is there a book here with my name on it?"
+            ],
+            [
+              "eileen",
+              "اتركيه.",
+              "Leave it."
+            ],
+            [
+              "narrator",
+              "طفلة أمام مرآة. صفحة فارغة. ثم سطر واحد.",
+              "A child before a mirror. A blank page. Then a single line."
+            ],
+            [
+              "narrator",
+              "«المرة السابقة انتهت عندما اختارت قمر الباب الخطأ.»",
+              "“Last time ended when Qamar chose the wrong door.”"
+            ],
+            [
+              "qamar",
+              "المرة السابقة؟",
+              "Last time?"
+            ],
+            [
+              "eileen",
+              "اسألي آزر عن التجربة السابعة.",
+              "Ask Azar about the seventh experiment."
+            ],
+            [
+              "narrator",
+              "استعادة ذكرى · ١ من ٤",
+              "Memory recovered · 1 of 4"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "title": [
+        "الغابة التي تسمع خوفك",
+        "The Forest That Hears Your Fear"
+      ],
+      "chapter": 4,
+      "art": "forest-0",
+      "goals": [
+        [
+          "ابحثي عن طريق عبر الضباب",
+          "Find a way through the mist"
+        ],
+        [
+          "ابحثي عن ألواح الجسر",
+          "Recover the planks"
+        ],
+        [
+          "تتبّعي العلامات على الألواح",
+          "Trace the plank markings"
+        ],
+        [
+          "أكملي الجسر",
+          "Repair the bridge"
+        ],
+        [
+          "اعبري إلى الكوخ",
+          "Cross to the cabin"
+        ]
+      ],
+      "entry": [
+        [
+          "qamar",
+          "اختفى الباب! بدأت أكره الأبواب في هذا المكان.",
+          "The door is gone! I’m starting to hate doors."
+        ],
+        [
+          "whisper",
+          "لن يحبك أحد عندما يعرف حقيقتك.",
+          "Nobody will love you when they know the truth."
+        ],
+        [
+          "qamar",
+          "هذا ليس حقيقياً.",
+          "That isn’t true."
+        ],
+        [
+          "narrator",
+          "الغابة لا تصنع مخاوفك. إنها تجعلها مسموعة.",
+          "The forest doesn’t make your fears. It gives them a voice."
+        ]
+      ],
+      "reward": [
+        "أثر الجسر",
+        "Bridge trace"
+      ],
+      "journal": [
+        "أضاء أول لوح من الدائرة نحو اليمين. الفوانيس تذكر أول خطوة.",
+        "The first plank lit from the circle towards the right. The lanterns remember the first step."
+      ],
+      "spots": [
+        {
+          "id": "hollow",
+          "name": [
+            "جوف الشجرة",
+            "Hollow"
+          ],
+          "x": 220,
+          "y": 509,
+          "w": 245,
+          "h": 300,
+          "note": [
+            "لوح الخوف. دائرة عند طرف ومثلث عند الآخر. على ضفة الغابة دائرة مماثلة.",
+            "Fear plank. A circle at one end and triangle at the other. The bank bears the same circle."
+          ]
+        },
+        {
+          "id": "cart",
+          "name": [
+            "العربة",
+            "Cart"
+          ],
+          "x": 730,
+          "y": 623,
+          "w": 245,
+          "h": 300,
+          "note": [
+            "لوح الغضب، بين المعيّن والمثلث. ولوح الاختيار، بين النجمة والمعيّن. على عتبة الكوخ نجمة. القطع التي تتلامس يجب أن تتطابق.",
+            "Anger spans diamond and triangle. Choice spans star and diamond. A star marks the cabin threshold. Touching ends must match."
+          ]
+        },
+        {
+          "id": "nuh",
+          "name": [
+            "نوح",
+            "Nuh"
+          ],
+          "x": 1000,
+          "y": 598,
+          "w": 245,
+          "h": 300,
+          "actor": "nuh",
+          "height": 595,
+          "lines": [
+            [
+              "nuh",
+              "لا تتقدّمي. الغابة خطيرة على من يسير وحده.",
+              "Don’t go any further. It’s dangerous to walk alone."
+            ],
+            [
+              "qamar",
+              "إذن ساعدني في عبورها.",
+              "Then help me across."
+            ],
+            [
+              "nuh",
+              "أنا آخر مخلوق يجب أن تطلبي منه المساعدة.",
+              "I’m the last person you should ask for help."
+            ],
+            [
+              "qamar",
+              "الجميع يقول ذلك. هل لديكم كتاب تعليمات؟",
+              "Everyone says that. Is there a handbook?"
+            ],
+            [
+              "nuh",
+              "الطريق الوحيد يبدأ من هناك. إذا خفتِ سمّي ما تشعرين به.",
+              "The only way starts there. If you’re afraid, name what you feel."
+            ]
+          ]
+        },
+        {
+          "id": "bridge",
+          "name": [
+            "الجسر",
+            "Bridge"
+          ],
+          "x": 1397,
+          "y": 571,
+          "w": 245,
+          "h": 300,
+          "board": "bridge",
+          "needs": [
+            "hollow",
+            "cart",
+            "nuh"
+          ],
+          "after": [
+            [
+              "qamar",
+              "ألن تأتي؟ لا يوجد أحد غيري.",
+              "Aren’t you coming? It’s only me."
+            ],
+            [
+              "nuh",
+              "هذا يكفي.",
+              "That’s enough."
+            ],
+            [
+              "narrator",
+              "يتأرجح الجسر. يمد نوح يده ليثبّت آخر لوح. يضيء الأول نحو اليمين.",
+              "The bridge sways. Nuh steadies the last plank. The first lights to the right."
+            ]
+          ]
+        },
+        {
+          "id": "cabin",
+          "name": [
+            "الكوخ",
+            "Cabin"
+          ],
+          "x": 1740,
+          "y": 327,
+          "w": 245,
+          "h": 300,
+          "exit": true,
+          "needs": [
+            "bridge"
+          ],
+          "lines": [
+            [
+              "nuh",
+              "انظري إليّ، لا إلى الماء. خطوة أخرى.",
+              "Look at me, not the water. One more step."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "title": [
+        "الكوخ والوحش",
+        "The cabin and the beast"
+      ],
+      "chapter": 4,
+      "art": "forest-1",
+      "goals": [
+        [
+          "لمن الكوب الثاني؟",
+          "Who is the second cup for?"
+        ],
+        [
+          "افحصي الخريطة والموقد",
+          "Study the map and hearth"
+        ],
+        [
+          "أنيري الطريق إلى بَرن",
+          "Light the way to Bern"
+        ],
+        [
+          "عودي إلى حافة الغابة",
+          "Return to the forest’s edge"
+        ]
+      ],
+      "reward": [
+        "المسؤولية · نوح",
+        "Responsibility · Nuh"
+      ],
+      "journal": [
+        "لا أختار كل شعور. أستطيع أن أتعلّم كيف أتصرف معه.",
+        "I don’t choose every feeling. I can learn how to respond."
+      ],
+      "spots": [
+        {
+          "id": "cups",
+          "name": [
+            "الكوبان",
+            "Two cups"
+          ],
+          "x": 275,
+          "y": 594,
+          "w": 245,
+          "h": 300,
+          "actor": "nuh",
+          "height": 562,
+          "lines": [
+            [
+              "qamar",
+              "تعيش وحدك؟ لماذا يوجد كوبان؟",
+              "You live alone? Why two cups?"
+            ],
+            [
+              "nuh",
+              "كان لي أصدقاء. كنت أغضب بسرعة. خافوا، وفي النهاية صدّقت أنني خطر على الجميع.",
+              "I had friends. I lost my temper easily. They were afraid. In time I believed I was dangerous to everyone."
+            ],
+            [
+              "qamar",
+              "وهل أنت كذلك؟",
+              "Are you?"
+            ],
+            [
+              "nuh",
+              "لا أعرف. هنا لا أضطر إلى اكتشاف الإجابة.",
+              "I don’t know. Here I never have to find out."
+            ],
+            [
+              "bern",
+              "هل من أحد؟ الغابة تحاول ابتلاع حقيبتي!",
+              "Anyone there? The forest is trying to eat my bag!"
+            ],
+            [
+              "nuh",
+              "بَرن! لا… لا أستطيع.",
+              "Bern! No… I can’t."
+            ],
+            [
+              "qamar",
+              "أنت خائف. الخوف ليس أمراً مخجلاً.",
+              "You’re scared. There’s no shame in that."
+            ]
+          ]
+        },
+        {
+          "id": "trail",
+          "name": [
+            "الخريطة",
+            "Map"
+          ],
+          "x": 976,
+          "y": 378,
+          "w": 245,
+          "h": 300,
+          "note": [
+            "الماء يغذّي الشجرة، والشجرة تقف تحت الشمس، وعندما تختفي الشمس يحرس القمر الطريق. لا يترك الحارس بلاطةً بلا ضوء، ولا يضيئها مرتين. أول خطوة تكرّر أثر الجسر.",
+            "Water feeds the tree, the tree stands under the sun. When the sun fades the moon keeps watch. The keeper lights every tile, none twice. The first step repeats the bridge trace."
+          ]
+        },
+        {
+          "id": "lanterns",
+          "name": [
+            "الفوانيس",
+            "Lanterns"
+          ],
+          "x": 1486,
+          "y": 315,
+          "w": 370,
+          "h": 300,
+          "board": "lanterns",
+          "needs": [
+            "trail",
+            "cups"
+          ],
+          "after": [
+            [
+              "narrator",
+              "يثبّت نوح الغصن ويرفع بَرن حقيبته.",
+              "Nuh holds up the branch. Bern frees his bag."
+            ],
+            [
+              "bern",
+              "وها أنت لا تزال تنقذني!",
+              "Still coming to my rescue!"
+            ],
+            [
+              "nuh",
+              "وأنت لا تزال تتكلم كثيراً.",
+              "And you still talk too much."
+            ],
+            [
+              "nuh",
+              "ظننت أنني إذا ابتعدت فلن أخطئ مرة أخرى.",
+              "I thought if I stayed away I’d never make another mistake."
+            ],
+            [
+              "qamar",
+              "ولن تفعل شيئاً جيداً لأحد أيضاً.",
+              "You wouldn’t do anyone any good either."
+            ],
+            [
+              "nuh",
+              "قد أغضب من جديد.",
+              "I could get angry again."
+            ],
+            [
+              "qamar",
+              "وأنا قد أخاف. ماذا بعد؟",
+              "And I might get scared. Then what?"
+            ],
+            [
+              "nuh",
+              "ربما حان وقت الكوب الثاني. خذي ختم المسؤولية.",
+              "Perhaps it’s time for the second cup. Take the seal of Responsibility."
+            ]
+          ]
+        },
+        {
+          "id": "edge",
+          "name": [
+            "حافة الغابة",
+            "Forest edge"
+          ],
+          "x": 1799,
+          "y": 638,
+          "w": 245,
+          "h": 300,
+          "exit": true,
+          "needs": [
+            "lanterns"
+          ],
+          "lines": [
+            [
+              "narrator",
+              "تتجمّد الأوراق. سرير، ساعة، ثم بياض.",
+              "The leaves freeze. A bed, a clock, then white."
+            ],
+            [
+              "mother",
+              "قمر؟ هل تسمعينني؟",
+              "Qamar? Can you hear me?"
+            ],
+            [
+              "qamar",
+              "أمي؟",
+              "Mum?"
+            ],
+            [
+              "other",
+              "أنتِ لست الأولى. عبرتِ هذه الغابة من قبل.",
+              "You aren’t the first. You’ve crossed these woods before."
+            ],
+            [
+              "qamar",
+              "هذا مستحيل.",
+              "That’s impossible."
+            ],
+            [
+              "other",
+              "تنسين كل مرة. لكنني لا أنسى.",
+              "You forget every time. I don’t."
+            ],
+            [
+              "azar",
+              "قمر، هل أنت بخير؟",
+              "Qamar, are you all right?"
+            ],
+            [
+              "qamar",
+              "أعتقد أنني رأيت نفسي.",
+              "I think I saw myself."
+            ],
+            [
+              "azar",
+              "علينا الوصول إلى البرج قبل اكتمال القمر الأخير.",
+              "We must reach the tower before the last moon is full."
+            ],
+            [
+              "qamar",
+              "لن أتحرك قبل أن تخبرني بالحقيقة.",
+              "I’m not going anywhere until you tell me the truth."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "title": [
+        "مسرح الوجوه",
+        "The Theatre of Faces"
+      ],
+      "chapter": 5,
+      "art": "theatre-0",
+      "goals": [
+        [
+          "اقرئي نقوش الإطارات",
+          "Read the mirror frames"
+        ],
+        [
+          "قارني الانعكاسات",
+          "Compare the reflections"
+        ],
+        [
+          "ابحثي عن الإطار الأخير",
+          "Find the final frame"
+        ],
+        [
+          "استجوبي المرايا",
+          "Question the mirrors"
+        ],
+        [
+          "اتبعي نِمر وراء المسرح",
+          "Follow Nimr backstage"
+        ]
+      ],
+      "entry": [
+        [
+          "narrator",
+          "على باب البرج دعوة. «تهانينا على الأختام الثلاثة! عرض واحد، ولا مغادرة قبل النهاية. مع خالص إعجابي بنفسي، نِمر».",
+          "An invitation on the tower. “Congratulations on three seals! One performance. No leaving before the finale. With great admiration for myself, Nimr.”"
+        ],
+        [
+          "azar",
+          "لا تثقي به.",
+          "Don’t trust him."
+        ],
+        [
+          "qamar",
+          "أنت أيضاً تخفي أشياء. كيف أقرّر من أصدّق؟",
+          "You hide things too. How do I know whom to believe?"
+        ],
+        [
+          "azar",
+          "لا أطلب منك أن تثقي بي دون دليل.",
+          "I won’t ask you to trust me without proof."
+        ],
+        [
+          "nimr",
+          "أهلاً بالجمهور العظيم! الحضور متواضع، لكن جودته استثنائية.",
+          "Welcome, my magnificent audience! A modest turnout, but of exceptional quality."
+        ],
+        [
+          "qamar",
+          "افتح الباب.",
+          "Open the door."
+        ],
+        [
+          "nimr",
+          "أولاً، أيّ وجه من وجوهك هو الحقيقي؟",
+          "First, which of your faces is real?"
+        ]
+      ],
+      "reward": [
+        "رمز الاختيار",
+        "Choice token"
+      ],
+      "journal": [
+        "الرمز في مقابل الفهم. أستطيع أن أختار حتى إن لم أعرف كل الإجابات.",
+        "The token faces Understanding. I can choose without knowing every answer."
+      ],
+      "spots": [
+        {
+          "id": "curtain",
+          "name": [
+            "إطار الستارة",
+            "Curtain frame"
+          ],
+          "x": 604,
+          "y": 448,
+          "w": 245,
+          "h": 300,
+          "note": [
+            "طفلة خلف ستارة تحجب الشمس. على الزجاج سهم يشير يميناً. محفور في الخشب «ما يراه الزجاج يميناً يكون في يدي اليسرى».",
+            "A child behind sun-blocking curtains. On the glass an arrow points right. Carved in wood “What glass sees on the right belongs in my left hand.”"
+          ]
+        },
+        {
+          "id": "friends",
+          "name": [
+            "إطار الرفاق",
+            "Friends frame"
+          ],
+          "x": 986,
+          "y": 447,
+          "w": 245,
+          "h": 300,
+          "note": [
+            "أرى وجهي في عيون أصدقائي. السهم في الزجاج يشير إلى أعلى. «لا ينقلب العلو في المرآة».",
+            "I see my face in my friends’ eyes. The arrow in the glass points up. “Height survives reflection.”"
+          ]
+        },
+        {
+          "id": "alone",
+          "name": [
+            "إطار الباب",
+            "Door frame"
+          ],
+          "x": 1352,
+          "y": 444,
+          "w": 245,
+          "h": 300,
+          "note": [
+            "أنا وحدي أمام باب مفتوح. لن يعبره أحد نيابة عني. يشير السهم المنعكس يساراً.",
+            "I stand alone before an open door. Nobody can walk through it for me. The reflected arrow points left."
+          ]
+        },
+        {
+          "id": "masks",
+          "name": [
+            "تاج نِمر",
+            "Nimr’s crown"
+          ],
+          "x": 298,
+          "y": 496,
+          "w": 245,
+          "h": 300,
+          "actor": "nimr",
+          "height": 433,
+          "board": "masks",
+          "needs": [
+            "curtain",
+            "friends",
+            "alone"
+          ],
+          "after": [
+            [
+              "nimr",
+              "هذا غير عادل! كنت أتوقع إجابة أبسط.",
+              "That’s unfair! I expected a simpler answer."
+            ],
+            [
+              "qamar",
+              "ربما السؤال نفسه ليس بسيطاً.",
+              "Maybe the question isn’t simple."
+            ],
+            [
+              "nimr",
+              "كنت حاكم هذا المكان. الجميع يستمعون إليّ ويطلبون مساعدتي.",
+              "I ruled this place. Everybody listened to me, everybody needed my help."
+            ],
+            [
+              "qamar",
+              "ماذا حدث؟",
+              "What happened?"
+            ],
+            [
+              "nimr",
+              "تعلّموا كيف يعيشون بدوني. هل تعرفين شعور أن يستغنوا عنك؟",
+              "They learnt to live without me. Do you know what it feels like to be dispensable?"
+            ],
+            [
+              "qamar",
+              "قد يقدّرونك حتى لو لم يحتاجوا إليك.",
+              "People can value you even when they don’t need you."
+            ],
+            [
+              "nimr",
+              "تتكلمين مثل آزر. أتريدين معرفة الحقيقة عنه؟ ادخلي.",
+              "You sound like Azar. Want to know the truth about him? Go on in."
+            ]
+          ]
+        },
+        {
+          "id": "stage",
+          "name": [
+            "الكواليس",
+            "Backstage"
+          ],
+          "x": 1740,
+          "y": 626,
+          "w": 245,
+          "h": 300,
+          "exit": true,
+          "needs": [
+            "masks"
+          ],
+          "lines": [
+            [
+              "narrator",
+              "يتشقق الزجاج ويسقط رمز الاختيار في كفّ قمر. ينغلق الباب بينها وبين آزر.",
+              "The glass splits. A token of Choice falls into Qamar’s hand. A door closes between her and Azar."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "title": [
+        "قاعة الاعتراف",
+        "Hall of Confession"
+      ],
+      "chapter": 5,
+      "art": "theatre-1",
+      "goals": [
+        [
+          "استمعي إلى السجل",
+          "Play the recording"
+        ],
+        [
+          "اجمعي رموز المؤسسين",
+          "Collect the founders’ tokens"
+        ],
+        [
+          "أعيدي وصل الأعمدة",
+          "Reconnect the pillars"
+        ],
+        [
+          "اقرئي سجل 07",
+          "Read record 07"
+        ]
+      ],
+      "reward": [
+        "الصراحة · آزر / التعاون · الجميع",
+        "Honesty · Azar / Connection · Everyone"
+      ],
+      "journal": [
+        "الصراحة تسبق التعاون. إخفاء الحقيقة يسلب الآخرين الاختيار. طلب المساعدة لا يلغي قدرتي على اتخاذ قراري.",
+        "Honesty before Connection. Hiding the truth steals choice. Asking for help doesn’t take my decision away."
+      ],
+      "spots": [
+        {
+          "id": "record",
+          "name": [
+            "سجل آزر",
+            "Azar’s archive"
+          ],
+          "x": 312,
+          "y": 416,
+          "w": 245,
+          "h": 300,
+          "note": [
+            "رمز الصراحة يقابل أول ختم. مشروع المرآة لإعادة بناء الذكريات المفقودة.",
+            "Honesty faces the first seal. Project Mirror was built to restore lost memories."
+          ],
+          "lines": [
+            [
+              "narrator",
+              "مشروع المرآة • إعادة بناء الذكريات المفقودة.",
+              "Project Mirror • Restoring lost memories."
+            ],
+            [
+              "azar",
+              "أردنا مكاناً يواجه فيه كل مخلوق ألمه برفقة أحد، ويغادر حين يصبح مستعداً.",
+              "We wanted a place where nobody had to face pain alone. Where you could leave when you were ready."
+            ],
+            [
+              "nimr",
+              "ولم نسمح لهم بالمغادرة؟ يمكننا جعلهم يحتاجون إلينا دائماً.",
+              "Why let them leave? We can make them need us forever."
+            ],
+            [
+              "azar",
+              "هذه ليست المساعدة التي اتفقنا عليها. لم يختاروا البقاء.",
+              "That isn’t the help we agreed on. They didn’t choose to stay."
+            ],
+            [
+              "qamar",
+              "إذن لم يكن سجناً في البداية.",
+              "So it wasn’t a prison at first."
+            ],
+            [
+              "nimr",
+              "كان بيتاً لا يغادره أحد. الحرية تجعلهم يتركونك.",
+              "A home nobody ever left. Freedom lets them abandon you."
+            ],
+            [
+              "qamar",
+              "أفضّل أن يبقى أحد معي لأنه يريد ذلك، لا لأنه لا يستطيع المغادرة.",
+              "I’d rather have someone stay because they want to, not because they can’t leave."
+            ],
+            [
+              "nimr",
+              "كفى!",
+              "Enough!"
+            ]
+          ]
+        },
+        {
+          "id": "founders",
+          "name": [
+            "رسالة المؤسسين",
+            "Founders’ letter"
+          ],
+          "x": 540,
+          "y": 755,
+          "w": 245,
+          "h": 300,
+          "note": [
+            "التعاون يقابل المسؤولية. ابدئي من الرأس بأختام الرفاق الثلاثة بحسب ترتيب نيلها، واتبعي عقارب الساعة. على الجدار المقابل نسخة ثانية من رمز التعاون.",
+            "Connection faces Responsibility. Start at the top with the three companions’ seals in the order earned, moving clockwise. There’s a second Connection mark on the facing wall."
+          ]
+        },
+        {
+          "id": "circle",
+          "name": [
+            "بلورة الأعمدة",
+            "Crystal pillars"
+          ],
+          "x": 1000,
+          "y": 331,
+          "w": 245,
+          "h": 300,
+          "board": "circle",
+          "needs": [
+            "record",
+            "founders"
+          ],
+          "after": [
+            [
+              "qamar",
+              "آزر! أحتاج إليك!",
+              "Azar! I need you!"
+            ],
+            [
+              "azar",
+              "ابتعدي عن الباب!",
+              "Stand back from the door!"
+            ],
+            [
+              "qamar",
+              "لا! ضع يدك على الرمز المقابل فقط.",
+              "No! Just put your hand on the matching symbol."
+            ],
+            [
+              "narrator",
+              "يضاء العمود السادس. يخمد احمرار البلورة.",
+              "The sixth column lights. The crystal’s red glow fades."
+            ],
+            [
+              "qamar",
+              "ظننت أن عليّ فعل كل شيء وحدي، حتى لا أكون عبئاً.",
+              "I thought I had to do everything alone so I wouldn’t be a burden."
+            ],
+            [
+              "azar",
+              "أحياناً طلب المساعدة هو ما يسمح لنا بالاقتراب من بعضنا.",
+              "Sometimes asking for help is what lets us grow close."
+            ],
+            [
+              "narrator",
+              "حصلتِ على ختمَي الصراحة والتعاون.",
+              "You received the seals of Honesty and Connection."
+            ]
+          ]
+        },
+        {
+          "id": "seven",
+          "name": [
+            "السجل 07",
+            "Record 07"
+          ],
+          "x": 1751,
+          "y": 513,
+          "w": 245,
+          "h": 300,
+          "exit": true,
+          "needs": [
+            "circle"
+          ],
+          "lines": [
+            [
+              "qamar",
+              "أنت مؤسّس الدار. وسمحت لنِمر بتحويلها إلى سجن.",
+              "You founded the House. You let Nimr make it a prison."
+            ],
+            [
+              "azar",
+              "لم أعرف في البداية. ثم حاولت إيقافه وحدي. أخفيت الحقيقة حتى صارت الدار أقوى مني.",
+              "At first I didn’t know. Then I tried to stop him alone. I hid the truth until the House grew stronger than me."
+            ],
+            [
+              "qamar",
+              "أتستطيع إصلاحها الآن؟",
+              "Can you fix it now?"
+            ],
+            [
+              "azar",
+              "ليس بمفردي.",
+              "Not by myself."
+            ],
+            [
+              "qamar",
+              "إذن سنتعاون. هذا لا يعني أنني نسيت ما فعلت.",
+              "Then we work together. That doesn’t mean I’ve forgotten what you did."
+            ],
+            [
+              "narrator",
+              "السجل 07 • قمر. «جمعت النسخة السابعة خمسة أختام. فشلت في قبول الحقيقة السادسة».",
+              "Record 07 • Qamar. “The seventh version collected five seals. She failed to accept the sixth truth.”"
+            ],
+            [
+              "qamar",
+              "ما معنى النسخة السابعة؟",
+              "What do they mean, seventh version?"
+            ],
+            [
+              "azar",
+              "قمر… ربما لم تكوني أول قمر تدخل هذا العالم.",
+              "Qamar… you may not be the first Qamar to enter this world."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "title": [
+        "برج القمر الأخير",
+        "Tower of the Last Moon"
+      ],
+      "chapter": 6,
+      "art": "tower-0",
+      "goals": [
+        [
+          "اقرئي آثار صعودك",
+          "Read the traces of your ascent"
+        ],
+        [
+          "اجمعي شظايا الزمن",
+          "Gather the fragments of time"
+        ],
+        [
+          "اعثري على آخر ذكرى",
+          "Find the last memory"
+        ],
+        [
+          "رتبي الأسماء السبعة",
+          "Order the seven names"
+        ],
+        [
+          "ادخلي وحدك",
+          "Enter alone"
+        ]
+      ],
+      "entry": [
+        [
+          "narrator",
+          "تلتقي الأختام الخمسة في قوس البرج. ينفتح الدرج.",
+          "Five seals meet beneath the arch. The stairway opens."
+        ],
+        [
+          "whisper",
+          "أنت مختلفة. يجب أن يحميك الجميع. لا تنتمين إلى هنا.",
+          "You’re different. Everyone has to protect you. You don’t belong here."
+        ],
+        [
+          "qamar",
+          "لماذا أسمع هذا؟",
+          "Why do I hear that?"
+        ],
+        [
+          "azar",
+          "يعكس البرج ما نؤمن به عن أنفسنا.",
+          "The tower reflects what we believe about ourselves."
+        ],
+        [
+          "qamar",
+          "لكنني لا أؤمن به.",
+          "I don’t believe those things."
+        ],
+        [
+          "azar",
+          "ربما سمعتِه كثيراً فحسب.",
+          "Perhaps you simply heard them too often."
+        ]
+      ],
+      "spots": [
+        {
+          "id": "child",
+          "name": [
+            "صورة قديمة",
+            "Old portrait"
+          ],
+          "x": 440,
+          "y": 365,
+          "w": 245,
+          "h": 300,
+          "note": [
+            "أصغر من أن أصل إلى مزلاج النافذة. جدّي يرفعني لأرى النجوم. كانت الصورة قبل أول موعد في دفتري.",
+            "Too small to reach the window latch. Grandfather lifted me to see the stars. The photograph predates the first entry in my appointment book."
+          ]
+        },
+        {
+          "id": "diary",
+          "name": [
+            "دفتر المواعيد",
+            "Appointments"
+          ],
+          "x": 194,
+          "y": 650,
+          "w": 245,
+          "h": 300,
+          "note": [
+            "موعد الفحص القديم، ثم في الهامش وصف لتلك الليلة. ارتجفت حين سمعت السقف، وقبل أن أعرف من هناك فتحت باب العليّة.",
+            "My first appointment. A later margin note describes that night. The crash made me tremble. Before I knew who was there, I opened the attic."
+          ]
+        },
+        {
+          "id": "steps",
+          "name": [
+            "صدى الدرج",
+            "Stair echoes"
+          ],
+          "x": 1300,
+          "y": 542,
+          "w": 245,
+          "h": 300,
+          "note": [
+            "مددت يدي في العليّة. غضبت منه بعد أن عرفت ما أخفاه في المسرح، ثم صعدت الدرج وأنا خائفة. الشجاعة لم تمحُ خوفي.",
+            "I offered my hand in the attic. I was furious at what he’d hidden in the theatre. Then I climbed despite my fear. Courage didn’t erase it."
+          ]
+        },
+        {
+          "id": "names",
+          "name": [
+            "الأسماء السبعة",
+            "Seven names"
+          ],
+          "x": 887,
+          "y": 639,
+          "w": 409,
+          "h": 300,
+          "board": "names",
+          "needs": [
+            "child",
+            "diary",
+            "steps"
+          ],
+          "after": [
+            [
+              "narrator",
+              "تذكرتِ ما عشته. لكن هل تعرفين ما أنتِ؟",
+              "You remember what you lived through. Do you know what you are?"
+            ]
+          ]
+        },
+        {
+          "id": "black",
+          "name": [
+            "الباب الأسود",
+            "Black door"
+          ],
+          "x": 1679,
+          "y": 504,
+          "w": 245,
+          "h": 300,
+          "exit": true,
+          "needs": [
+            "names"
+          ],
+          "lines": [
+            [
+              "azar",
+              "سأنتظر هنا.",
+              "I’ll wait here."
+            ],
+            [
+              "qamar",
+              "هذه المرّة، دعني أختار متى أطلب يدك.",
+              "This time let me decide when to ask for your hand."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "title": [
+        "الغرفة التي لا تملك مرآة",
+        "The Room Without a Mirror"
+      ],
+      "chapter": 6,
+      "art": "tower-1",
+      "goals": [
+        [
+          "اقتربي من الفتاة",
+          "Approach the girl"
+        ],
+        [
+          "اختبري ما تراه المرآة",
+          "Test what the mirror saw"
+        ],
+        [
+          "اسألي نِمر عن القلب",
+          "Ask Nimr about the heart"
+        ],
+        [
+          "أعيدي الأختام",
+          "Restore the seals"
+        ],
+        [
+          "اختاري بابك",
+          "Choose your door"
+        ]
+      ],
+      "spots": [
+        {
+          "id": "double",
+          "name": [
+            "الفتاة الأخرى",
+            "The other girl"
+          ],
+          "x": 488,
+          "y": 628,
+          "w": 245,
+          "h": 300,
+          "actor": "other",
+          "height": 408,
+          "lines": [
+            [
+              "qamar",
+              "أنتِ…",
+              "You’re…"
+            ],
+            [
+              "other",
+              "أنتِ. اسمي قمر.",
+              "You. My name is Qamar."
+            ],
+            [
+              "qamar",
+              "هذا اسمي أنا! هل أنت نسخة مني؟",
+              "That’s my name! Are you a copy of me?"
+            ],
+            [
+              "other",
+              "ربما أنت النسخة. ماذا قال جدّك أول مرة شاهدتما النجوم؟",
+              "Perhaps you’re the copy. What did Grandfather say the first time you saw the stars?"
+            ],
+            [
+              "qamar",
+              "لا نرى النجوم كلها، لكن هذا لا يعني أنها غير موجودة.",
+              "We can’t see all the stars. That doesn’t mean they aren’t there."
+            ],
+            [
+              "other",
+              "وآخر مرة تحدثتِ معه؟",
+              "And the last time you spoke to him?"
+            ],
+            [
+              "qamar",
+              "لا أتذكّر.",
+              "I can’t remember."
+            ],
+            [
+              "other",
+              "هل يجعلك ذلك أقل حباً له؟",
+              "Does that mean you loved him less?"
+            ],
+            [
+              "qamar",
+              "لا.",
+              "No."
+            ],
+            [
+              "other",
+              "فلماذا يلغي ضياع ذكرى واحدة الشخص الذي كنتِه؟",
+              "Then why would one lost memory erase who you were?"
+            ]
+          ]
+        },
+        {
+          "id": "possibility",
+          "name": [
+            "صور متحركة",
+            "Moving images"
+          ],
+          "x": 807,
+          "y": 369,
+          "w": 245,
+          "h": 300,
+          "needs": [
+            "double"
+          ],
+          "lines": [
+            [
+              "narrator",
+              "قمر تطرق البرج بلا أختام. قمر تعطي نِمر المفاتيح. قمر تترك آزر في العليّة.",
+              "Qamar knocks without seals. Qamar hands Nimr the keys. Qamar leaves Azar in the attic."
+            ],
+            [
+              "qamar",
+              "هل فعلتُ كل هذا؟",
+              "Did I do all that?"
+            ],
+            [
+              "other",
+              "لا. احتمالات. حين دخلتِ حاولت المرآة فهمك، ولم تستطع اختصارك في صورة واحدة. صنعت سبعة احتمالات.",
+              "No. Possibilities. The mirror tried to understand you when you entered. One image couldn’t hold you. It made seven possibilities."
+            ],
+            [
+              "qamar",
+              "لستُ النسخة السابعة؟",
+              "I’m not the seventh copy?"
+            ],
+            [
+              "other",
+              "أنتِ قمر التي دخلت من العليّة. ما رأيته من احتمالاتك بدا لي كذكريات حقيقية. لهذا ظننت أنك عدت.",
+              "You’re the Qamar who came through the attic. Your possibilities felt like memories to me. I thought you’d returned."
+            ],
+            [
+              "qamar",
+              "وأنتِ؟",
+              "What about you?"
+            ],
+            [
+              "other",
+              "احتمال يستطيع التفكير والشعور والاختيار. وُلدتِ إنسانة ووُلدتُ من مرآة. هل يجعلني ذلك أقل منك؟",
+              "A possibility who thinks, feels and chooses. You were born human. I was born of a mirror. Am I worth less?"
+            ],
+            [
+              "other",
+              "هل أنا إنسان؟",
+              "Am I human?"
+            ]
+          ]
+        },
+        {
+          "id": "heart",
+          "name": [
+            "قلب الدار",
+            "House heart"
+          ],
+          "x": 1160,
+          "y": 608,
+          "w": 245,
+          "h": 300,
+          "needs": [
+            "possibility"
+          ],
+          "note": [
+            "على كل حلقة خمس علامات، من ٠ إلى ٤. عند ختم المحاولة واحد. يتقدّم العدد مع الساعة درجة في كل موضع. بعد الأربعة صفر.",
+            "Each ring has five marks, 0 to 4. Attempt carries one. Clockwise, each seat adds a step. After four comes zero."
+          ],
+          "lines": [
+            [
+              "nimr",
+              "أنا من جعل المرآة تحتفظ بالاحتمالات. أردت معرفة أي اختيار يجعل الشخص يبقى.",
+              "I made the mirror keep the possibilities. I wanted to know which choice would make someone stay."
+            ],
+            [
+              "qamar",
+              "وما زلت لا تفهم.",
+              "You still don’t understand."
+            ],
+            [
+              "nimr",
+              "أعرف. بدأت الدار مكاناً للمساعدة. جعلتها مخبئي من الوحدة.",
+              "I know. The House began as a refuge. I made it my hiding place from loneliness."
+            ],
+            [
+              "qamar",
+              "آذيت الكثيرين. ماذا ستفعل؟",
+              "You hurt so many people. What will you do?"
+            ],
+            [
+              "nimr",
+              "لا أعرف.",
+              "I don’t know."
+            ],
+            [
+              "other",
+              "خمسة أختام. السادس هنا. اسمه الاختيار.",
+              "Five seals. The sixth is here. Its name is Choice."
+            ]
+          ]
+        },
+        {
+          "id": "seals",
+          "name": [
+            "دوائر الأختام",
+            "Seal rings"
+          ],
+          "x": 1502,
+          "y": 459,
+          "w": 245,
+          "h": 300,
+          "board": "seals",
+          "needs": [
+            "heart",
+            "double",
+            "possibility"
+          ],
+          "after": [
+            [
+              "narrator",
+              "تتّقد الدائرة السادسة. «عرّفي الإنسان».",
+              "The sixth circle lights. “Define a human being.”"
+            ]
+          ]
+        },
+        {
+          "id": "choice",
+          "name": [
+            "الباب الأخير",
+            "Last door"
+          ],
+          "x": 1755,
+          "y": 546,
+          "w": 245,
+          "h": 300,
+          "exit": true,
+          "needs": [
+            "seals"
+          ]
+        }
+      ]
+    }
+  ],
+  "boards": {
+    "faces": {
+      "title": [
+        "محكمة الزمن",
+        "A trial of time"
+      ],
+      "rule": [
+        "اسندي لكل قناع دوره، ثم حدّدي موضع المفتاح. غيّري النقوش بلمسها. الوجوه من اليسار إلى اليمين كما في البوابة.",
+        "Tap each inscription to assign its role, then set the key recess. Faces keep their physical left-to-right positions."
+      ],
+      "hints": [
+        [
+          "ليس كل صوت دليلاً مستقلاً.",
+          "Not every voice is an independent witness."
+        ],
+        [
+          "قارني ما قيل عن البدر بما رأته العين.",
+          "Compare the full moon testimony to what was visible."
+        ],
+        [
+          "الفم الذي تحرك بلا رمل صدى، فلا تعدّي صوته مرتين.",
+          "The mouth moving without sand echoes another. Don’t count it twice."
+        ],
+        [
+          "من اليسار صدق، كذب، صدى. نفي الكاذب يؤكّد التجويف الأيسر.",
+          "From the left set Truth, Lie, Echo. The liar’s denial confirms the left recess."
+        ]
+      ],
+      "pieces": [
+        [
+          "صدق",
+          "Truth"
+        ],
+        [
+          "كذب",
+          "Lie"
+        ],
+        [
+          "صدى",
+          "Echo"
+        ],
+        [
+          "خلفي",
+          "Behind me"
+        ],
+        [
+          "ليس خلف الأيسر",
+          "Not behind the left"
+        ],
+        [
+          "خلف الأيسر",
+          "Behind the left"
+        ],
+        [
+          "التجويف",
+          "Recess"
+        ],
+        [
+          "يسار",
+          "Left"
+        ],
+        [
+          "وسط",
+          "Centre"
+        ],
+        [
+          "يمين",
+          "Right"
+        ]
+      ],
+      "fail": [
+        "لم تتفق الأقنعة على الشهادة. اختبري الأدوار أولاً على ليلة البدر.",
+        "The masks disagree. Test their roles on the full moon first."
+      ],
+      "kind": "faces",
+      "initial": [
+        2,
+        0,
+        1,
+        1
+      ],
+      "target": [
+        0,
+        1,
+        2,
+        0
+      ]
+    },
+    "gears": {
+      "title": [
+        "قابض الساعة",
+        "Clock escapement"
+      ],
+      "rule": [
+        "بدّلي الترسين الداخليين حتى تتلامس الأسنان. أديري الأسهم من اليسار. كل محور يحرّك ما على يمينه فقط والجار يدور عكسه.",
+        "Swap the two inner wheels until their teeth engage. Turn the arrows from the left. Each shaft drives only those to its right. Neighbours turn in opposite directions."
+      ],
+      "hints": [
+        [
+          "ابدئي بالمسافات لا بالسهام.",
+          "Start with spacing, not arrows."
+        ],
+        [
+          "راجعي المسطرة في الورشة ونقش الرمل في الدفتر.",
+          "Check the workshop ruler and the hourglass note."
+        ],
+        [
+          "اطـرحي نصف قطر المدخل من المسافة الأولى. ثبّتي كل سهم قبل الانتقال يميناً.",
+          "Subtract the input radius from the first gap. Set each arrow before moving right."
+        ],
+        [
+          "ركّبي ٥ ثم ٢. اضبطي الأسهم من اليسار لأعلى ثم يسار فأسفل فيمين.",
+          "Fit 5 then 2. From the left aim up, left, down, right."
+        ]
+      ],
+      "pieces": [
+        [
+          "المسافات 8 · 7 · 6",
+          "Gaps 8 · 7 · 6"
+        ],
+        [
+          "تبديل",
+          "Swap"
+        ],
+        [
+          "تعشيق",
+          "Engaged"
+        ],
+        [
+          "أعلى",
+          "Up"
+        ],
+        [
+          "يمين",
+          "Right"
+        ],
+        [
+          "أسفل",
+          "Down"
+        ],
+        [
+          "يسار",
+          "Left"
+        ]
+      ],
+      "fail": [
+        "توقّفت الإبرة. قارني كل سهم بالسابق ولا تنسي أثر المفتاح.",
+        "The needle stalls. Compare each marker with its predecessor and check the key impression."
+      ],
+      "kind": "gears",
+      "initial": [
+        0,
+        2,
+        2,
+        1,
+        3,
+        0
+      ],
+      "target": [
+        2,
+        1,
+        0,
+        3,
+        2,
+        1
+      ]
+    },
+    "shelf": {
+      "title": [
+        "الرفّ الذي يتذكّر",
+        "The shelf remembers"
+      ],
+      "rule": [
+        "من اليسار، رتّبي عُمر الشجرة ثم الأغلفة الموافقة تحته. لمبادلة قطعتين المسِي إحداهما ثم الأخرى في الصف نفسه.",
+        "From the left, restore the tree’s life and match each cover beneath it. Select two pieces in one row to swap."
+      ],
+      "hints": [
+        [
+          "ليس كل ما يتفتّح وردةً على الغلاف.",
+          "Not everything in bloom is a rose on a cover."
+        ],
+        [
+          "ثبّتي عمر الشجرة، ثم ضعي النجمة أسفل الثمرة.",
+          "Set the tree’s ages, then place Star under Fruit."
+        ],
+        [
+          "هناك زوج متلاصق يسبقه غلاف واحد.",
+          "One cover precedes an inseparable pair."
+        ],
+        [
+          "بذرة، شجرة، زهرة، ثمرة. وتحتها فراشة، صقيع، وردة، نجمة.",
+          "Seed, Tree, Blossom, Fruit. Below them Butterfly, Frost, Rose, Star."
+        ]
+      ],
+      "pieces": [
+        [
+          "✿ زهرة",
+          "✿ Blossom"
+        ],
+        [
+          "◉ ثمرة",
+          "◉ Fruit"
+        ],
+        [
+          "◌ بذرة",
+          "◌ Seed"
+        ],
+        [
+          "♧ شجرة",
+          "♧ Tree"
+        ],
+        [
+          "❄ صقيع",
+          "❄ Frost"
+        ],
+        [
+          "✦ نجمة",
+          "✦ Star"
+        ],
+        [
+          "♢ فراشة",
+          "♢ Butterfly"
+        ],
+        [
+          "❀ وردة",
+          "❀ Rose"
+        ]
+      ],
+      "fail": [
+        "عاد أحد الكتب إلى الهواء. هل يصدق الترتيب على الصفين معاً؟",
+        "A book floats free. Does the order work for both rows?"
+      ],
+      "kind": "paired",
+      "initial": [
+        0,
+        2,
+        1,
+        3,
+        5,
+        7,
+        4,
+        6
+      ],
+      "target": [
+        2,
+        3,
+        0,
+        1,
+        6,
+        4,
+        7,
+        5
+      ]
+    },
+    "pages": {
+      "title": [
+        "وجها الرسالة",
+        "Two sides of the letter"
+      ],
+      "rule": [
+        "رتّبي ما تتذكّره إيلين من اليسار، ثم خاطي علامات الرسالة أسفله. اختاري قطعتين من صف واحد لتبادلهما.",
+        "Restore Eileen’s memories from the left. Then stitch the letter’s marks underneath. Swap two pieces in the same row."
+      ],
+      "hints": [
+        [
+          "ما الفرق بين لحظة كتابة الاعتذار ولحظة اكتشافه؟",
+          "When was the apology written, and when was it found?"
+        ],
+        [
+          "الحروف لإيلين، والخياطة لصديقتها.",
+          "Eileen remembers the words. Her friend left the stitches."
+        ],
+        [
+          "أغلقت الباب بعد الكلمة، واكتشفت الاعتذار اليوم. اجعلي القمر وسط الخيط.",
+          "She shut the door after the hurt, and learnt of the apology today. Centre the moon."
+        ],
+        [
+          "زرعنا، اختلفنا، كلمة، أغلقت، وجدت. ريشة، نجمة، قمر، مفتاح، وردة.",
+          "Plant, dispute, word, door, apology. Feather, Star, Moon, Key, Rose."
+        ]
+      ],
+      "pieces": [
+        [
+          "أغلقت الباب",
+          "I shut the door"
+        ],
+        [
+          "كلمة جرحتني",
+          "A word cut deep"
+        ],
+        [
+          "زرعنا معاً",
+          "We planted together"
+        ],
+        [
+          "وجدت اعتذارها",
+          "I found her apology"
+        ],
+        [
+          "اختلفنا على اسم الشجرة",
+          "We disputed the tree’s name"
+        ],
+        [
+          "مفتاح",
+          "Key"
+        ],
+        [
+          "وردة",
+          "Rose"
+        ],
+        [
+          "ريشة",
+          "Feather"
+        ],
+        [
+          "قمر",
+          "Moon"
+        ],
+        [
+          "نجمة",
+          "Star"
+        ]
+      ],
+      "fail": [
+        "يلتوي الخيط. راجعي أثر الرسالة وترتيب أسباب الخصام.",
+        "The thread twists. Check the letter and the chain of events."
+      ],
+      "kind": "paired",
+      "initial": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "target": [
+        2,
+        4,
+        1,
+        0,
+        3,
+        7,
+        9,
+        8,
+        5,
+        6
+      ]
+    },
+    "bridge": {
+      "title": [
+        "الجسر الذي لا يحتمل الكذب",
+        "A bridge that cannot lie"
+      ],
+      "rule": [
+        "ضعي الشعور عند فقد الأمان أولاً، ثم الشعور بالظلم، ثم ما يبقى مسؤوليتي. بادلي لوحين واقلبي الأطراف ليتصل الطريق من الدائرة إلى النجمة.",
+        "First, what I feel when unsafe. Then, what I feel at injustice. Last, what remains my responsibility. Swap planks and flip their ends to connect circle to star."
+      ],
+      "hints": [
+        [
+          "الشعور ليس فعلاً.",
+          "A feeling isn’t an action."
+        ],
+        [
+          "الطرفان المتجاوران يحملان النقش نفسه.",
+          "The touching ends have identical marks."
+        ],
+        [
+          "ابدئي بالخوف ودائرته يساراً، وانتهي بالاختيار.",
+          "Place Fear with its circle on the left. Finish with Choice."
+        ],
+        [
+          "الخوف ثم الغضب ثم الاختيار. اتبعي دائرة، مثلث، معيّن، نجمة.",
+          "Fear, Anger, Choice. Connect circle, triangle, diamond, star."
+        ]
+      ],
+      "pieces": [
+        [
+          "الغضب",
+          "Anger"
+        ],
+        [
+          "الاختيار",
+          "Choice"
+        ],
+        [
+          "الخوف",
+          "Fear"
+        ],
+        [
+          "اقلب",
+          "Flip"
+        ]
+      ],
+      "fail": [
+        "تصدّع عند الوصلة. راجعي المشاعر وطرفي كل لوح.",
+        "A joint cracked. Check the feelings and both ends of each plank."
+      ],
+      "kind": "bridge",
+      "initial": [
+        0,
+        1,
+        2,
+        0,
+        0,
+        1
+      ],
+      "target": [
+        2,
+        0,
+        1,
+        0,
+        1,
+        1
+      ]
+    },
+    "lanterns": {
+      "title": [
+        "فوانيس الغابة",
+        "Forest lanterns"
+      ],
+      "rule": [
+        "ارسمي طريقاً واحداً بلمس البلاطات المتجاورة أفقياً أو عمودياً. المسِي بلاطة مضيئة للرجوع إليها. ابدئي من مصدر الحياة.",
+        "Trace one continuous route by tapping adjacent tiles horizontally or vertically. Tap a lit tile to rewind. Start at the source of life."
+      ],
+      "hints": [
+        [
+          "الحروف المرسومة في الخريطة تصف ترتيب المصابيح.",
+          "The map tells you the order of the lanterns."
+        ],
+        [
+          "راجعي أول خطوة من الجسر، واقرئي الحكاية من الماء إلى القمر.",
+          "Recall the first bridge step and read from water to moon."
+        ],
+        [
+          "ابدئي من النهر ثم يميناً. اتركي الصف الأعلى للعودة.",
+          "Start at the river and head right. Save the top row for the return."
+        ],
+        [
+          "اتبعي الإشارة التالية",
+          "Follow the next mark"
+        ]
+      ],
+      "pieces": [
+        [
+          "نهر",
+          "River"
+        ],
+        [
+          "شجرة",
+          "Tree"
+        ],
+        [
+          "شمس",
+          "Sun"
+        ],
+        [
+          "قمر",
+          "Moon"
+        ]
+      ],
+      "fail": [
+        "يلزم ضوء واحد لكل بلاطة، وترتيب الخريطة واتجاه الخطوة الأولى.",
+        "Light every tile once. Check the map order and your first direction."
+      ],
+      "kind": "path",
+      "initial": [],
+      "target": [
+        12,
+        13,
+        9,
+        8,
+        4,
+        5,
+        6,
+        10,
+        14,
+        15,
+        11,
+        7,
+        3,
+        2,
+        1,
+        0
+      ]
+    },
+    "masks": {
+      "title": [
+        "أي وجه حقيقي؟",
+        "Which face is real?"
+      ],
+      "rule": [
+        "بادلي العبارات تحت الإطارات، ثم أَديري الأسهم لتطابق الأصل خارج الزجاج. ترتيب المرايا من اليسار.",
+        "Swap the captions beneath the frames, then rotate each arrow to its real direction outside the glass. Read from the left."
+      ],
+      "hints": [
+        [
+          "كل مرآة تجيب عن سؤال مختلف.",
+          "Each mirror answers a different question."
+        ],
+        [
+          "ما مرّ بي، ومن يراني، وما أقرّره. تأمّلي اتجاه المسامير.",
+          "My past, my witnesses, my decision. Consider the directions."
+        ],
+        [
+          "ينقلب اليمين واليسار فقط. تحقّقي ثم اسألي هل تكفي صورة وحدها.",
+          "Swap left and right only. Test, then ask if a single image is enough."
+        ],
+        [
+          "الماضي، نظرة الآخرين، الاختيار. يسار، أعلى، يمين. اجمعي الوجوه.",
+          "Past, others, choice. Left, up, right. Embrace all the faces."
+        ]
+      ],
+      "pieces": [
+        [
+          "نظرة الآخرين",
+          "How others see me"
+        ],
+        [
+          "ما أختار فعله",
+          "What I choose"
+        ],
+        [
+          "ما حدث لي",
+          "What happened to me"
+        ],
+        [
+          "الستارة",
+          "Curtain"
+        ],
+        [
+          "الرفاق",
+          "Friends"
+        ],
+        [
+          "الباب",
+          "Door"
+        ],
+        [
+          "كلها أجزاء مني، ولا تكفي واحدة وحدها.",
+          "Each is part of me. None is enough alone."
+        ]
+      ],
+      "fail": [
+        "لا تتطابق الحكاية مع النقوش، أو أنّ وجهاً واحداً أسقط ما تراه المرآتان الأخريان.",
+        "The engravings disagree, or one face leaves out what the other two see."
+      ],
+      "kind": "mirrors",
+      "initial": [
+        0,
+        1,
+        2,
+        0,
+        1,
+        2,
+        0
+      ],
+      "target": [
+        2,
+        0,
+        1,
+        3,
+        0,
+        1,
+        1
+      ]
+    },
+    "circle": {
+      "title": [
+        "دائرة المؤسسين",
+        "Founders’ circle"
+      ],
+      "rule": [
+        "اختاري رمزين لتبديلهما. اقرئي من أعلى مع الساعة. لكل عمود مقابل يبعد ثلاث خطوات.",
+        "Choose two symbols to swap. Start at the top and move clockwise. Opposing columns are three steps apart."
+      ],
+      "hints": [
+        [
+          "ثلاثة أختام وثلاثة رموز. أحد الرموز لم يصبح ختماً بعد.",
+          "Three seals and three tokens. One token isn’t a seal yet."
+        ],
+        [
+          "ضعي بَرن وإيلين ونوح في النصف الأول.",
+          "Place Bern, Eileen and Nuh in the first half."
+        ],
+        [
+          "ما أخفاه آزر مقابل ما يحتاجه بَرن. بقي نصف الرمز خلف الباب.",
+          "What Azar hid faces what Bern needed. Half a mark lies beyond the door."
+        ],
+        [
+          "المحاولة، الفهم، المسؤولية، الصراحة، الاختيار، التعاون. ثم نادي آزر.",
+          "Attempt, Understanding, Responsibility, Honesty, Choice, Connection. Then call Azar."
+        ]
+      ],
+      "pieces": [
+        [
+          "التعاون",
+          "Connection"
+        ],
+        [
+          "الفهم",
+          "Understanding"
+        ],
+        [
+          "الصراحة",
+          "Honesty"
+        ],
+        [
+          "المحاولة",
+          "Attempt"
+        ],
+        [
+          "الاختيار",
+          "Choice"
+        ],
+        [
+          "المسؤولية",
+          "Responsibility"
+        ],
+        [
+          "لا يستطيع أحد تحرير نفسه وحده.",
+          "Nobody can free themselves alone."
+        ],
+        [
+          "اطلبي المساعدة من آزر",
+          "Ask Azar for help"
+        ]
+      ],
+      "fail": [
+        "راجعي الأختام في دفتر قمر والعلامات في الجهة المقابلة.",
+        "Check the seals in the notebook against their opposites."
+      ],
+      "kind": "circle",
+      "initial": [
+        0,
+        4,
+        3,
+        5,
+        1,
+        2,
+        0
+      ],
+      "target": [
+        3,
+        1,
+        5,
+        2,
+        4,
+        0,
+        1
+      ]
+    },
+    "names": {
+      "title": [
+        "لا تدخل إلا الهوية الحقيقية",
+        "Only a true identity may enter"
+      ],
+      "rule": [
+        "من اليسار، الأقدم أولاً. كل مقبض يحرّك ثلاثة تماثيل متجاورة، فينقل أولها إلى آخر الثلاثة. مرّتان تعكسان الحركة.",
+        "Oldest first, from the left. A handle cycles three adjacent statues, sending the first to the end of that trio. Two turns undo one."
+      ],
+      "hints": [
+        [
+          "الصفات تصف أحداثاً، لا قيمة الإنسان.",
+          "The names describe moments, not worth."
+        ],
+        [
+          "رتّبي أحداث البيت قبل الدار. العناية بالغريب جاءت بعد فتح الباب.",
+          "Home comes before the House. You helped the stranger after opening the door."
+        ],
+        [
+          "ثبّتي اليسار أولاً. طفلة، مريضة، خائفة، فضولية، صديقة، غاضبة، شجاعة.",
+          "Work from the left. Child, Ill, Afraid, Curious, Friend, Angry, Brave."
+        ],
+        [
+          "المقبض التالي",
+          "Next handle"
+        ]
+      ],
+      "pieces": [
+        [
+          "الخائفة",
+          "Afraid"
+        ],
+        [
+          "المريضة",
+          "Ill"
+        ],
+        [
+          "الصديقة",
+          "Friend"
+        ],
+        [
+          "الطفلة",
+          "Child"
+        ],
+        [
+          "الشجاعة",
+          "Brave"
+        ],
+        [
+          "الغاضبة",
+          "Angry"
+        ],
+        [
+          "الفضولية",
+          "Curious"
+        ]
+      ],
+      "fail": [
+        "الصورة أقدم من الموعد، والشجاعة أحدث من الغضب. راجعي الهامش.",
+        "The photo came before the appointment. Courage followed anger. Revisit the margin."
+      ],
+      "kind": "triple",
+      "initial": [
+        6,
+        5,
+        0,
+        3,
+        2,
+        1,
+        4
+      ],
+      "target": [
+        3,
+        1,
+        0,
+        6,
+        2,
+        5,
+        4
+      ]
+    },
+    "seals": {
+      "title": [
+        "الباب الذي لا يُفتح بالقوة",
+        "The door that resists force"
+      ],
+      "rule": [
+        "ابدئي من الأعلى مع الساعة. بادلي الأختام حسب اكتسابها. زر النبض يزيد عدّاد موضعه والموضع التالي درجة. الأخير يتصل بالأول. راجعي نقش القلب.",
+        "From the top clockwise, swap seals into the order earned. A pulse advances its seat and the next. The last wraps to the first. Check the heart inscription."
+      ],
+      "hints": [
+        [
+          "افصلي ترتيب الأختام عن عدّادات المقاعد.",
+          "Separate the seal order from the seat counters."
+        ],
+        [
+          "اتّبعي الدفتر. ينبغي أن تعرض العدادات ١،٢،٣،٤،٠.",
+          "Follow your journal. The counters must read 1, 2, 3, 4, 0."
+        ],
+        [
+          "ثبّتي الأول مؤقتاً، ثم مرّي على البقية. إن تغيّر الأول بعد الأخير غيّري نبضات البداية وجربي ثانية.",
+          "Set the first temporarily, then work around. If the last spoils the first, vary your starting pulses and retry."
+        ],
+        [
+          "المحاولة، الفهم، المسؤولية، الصراحة، التعاون. النبضة التالية",
+          "Attempt, Understanding, Responsibility, Honesty, Connection. Next pulse"
+        ]
+      ],
+      "pieces": [
+        [
+          "التعاون",
+          "Connection"
+        ],
+        [
+          "الفهم",
+          "Understanding"
+        ],
+        [
+          "الصراحة",
+          "Honesty"
+        ],
+        [
+          "المحاولة",
+          "Attempt"
+        ],
+        [
+          "المسؤولية",
+          "Responsibility"
+        ],
+        [
+          "نبضة",
+          "Pulse"
+        ]
+      ],
+      "fail": [
+        "تعود الطاقة إلى بدايتها. افحصي أول عدّاد بعد تحريك الأخير.",
+        "The energy returns to the start. Check the first dial after changing the last."
+      ],
+      "kind": "pulse",
+      "initial": [
+        0,
+        2,
+        4,
+        1,
+        3,
+        4,
+        3,
+        1,
+        3,
+        1
+      ],
+      "target": [
+        3,
+        1,
+        4,
+        2,
+        0,
+        1,
+        2,
+        3,
+        4,
+        0
+      ]
+    }
+  }
+}

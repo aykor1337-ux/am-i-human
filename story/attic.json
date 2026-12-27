@@ -1,0 +1,74 @@
+{
+  "hotspots": [
+    {"id":"stairs","x":135,"y":604,"w":211,"h":344},
+    {"id":"poem","x":545,"y":548,"w":230,"h":236},
+    {"id":"stranger","x":968,"y":610,"w":355,"h":352},
+    {"id":"chest","x":1342,"y":641,"w":294,"h":248},
+    {"id":"mirror","x":1684,"y":409,"w":265,"h":606}
+  ],
+  "symbols": ["star","eye","moon","key","flower"],
+  "sequence": ["star","moon"],
+  "poem": {
+    "ar":"حين تنام العيون،\nوحين يغيب الضوء،\nتبقى النجمة شاهدة،\nويتبعها القمر.",
+    "en":"When eyes close in sleep\nand the light fades away,\nthe star bears witness,\nand the moon follows."
+  },
+  "inscription": {"ar":"اختر الشاهد ثم من تبعه","en":"Choose the witness, then the one who followed."},
+  "revisit": {
+    "poem": ["stranger","رأيتُ كتاباً مفتوحاً قرب المصباح… أهو لجدّك؟","I saw a book lying open by the lamp… Was it your grandfather’s?"],
+    "chest": ["qamar","جدي لا يترك قصيدةً قرب صندوق مقفل عبثاً. ما الذي أرادني أن ألاحظه؟","Grandfather wouldn’t leave a poem by a locked chest for nothing. What did he want me to notice?"],
+    "kit": ["qamar","وجدتُ الحقيبة! لحظة، تركتُها في الصندوق.","I found the kit! Wait, I left it in the chest."],
+    "aid": ["qamar","أحضرتُ حقيبة الإسعافات. دعني أساعدك.","I brought the first-aid kit. Let me help you."],
+    "mirror": ["azar","ذلك الضوء… هل ترينه في الزجاج أيضاً؟","That light… Can you see it in the glass too?"]
+  },
+  "meet": [
+    ["stranger","أغلقي الباب…","Close the door…"],
+    ["qamar","أنت… من أنت؟","Who… who are you?"],
+    ["stranger","هذا ليس السؤال المهم.","That’s not the question that matters."],
+    ["qamar","بالنسبة إليّ، إنه مهم جداً.","It matters quite a lot to me."],
+    ["stranger","هل رأيتِ أحداً يتبعني؟","Did you see anyone following me?"],
+    ["qamar","رأيتُ سقفي يتعرض لهجوم فقط.","All I saw was my roof coming under attack."],
+    ["stranger","ليس عليك مساعدتي.","You don’t have to help me."],
+    ["qamar","جيد، لأنني لم أقرر بعد.","Good. I haven’t decided yet."],
+    ["qamar","لكن يمكنني أن أحضر لك ماءً على الأقل.","But I can at least get you some water."]
+  ],
+  "name": [
+    ["stranger","لماذا ساعدتِني؟","Why did you help me?"],
+    ["qamar","لأنك كنت تحتاج إلى مساعدة.","Because you needed help."],
+    ["stranger","ألا تخافين مما أنا عليه؟","Aren’t you afraid of what I am?"],
+    ["qamar","أنا لا أعرف حتى ما أنت عليه.","I don’t even know what you are."],
+    ["stranger","أنا لست بشرياً.","I’m not human."],
+    ["qamar","هذا واضح قليلاً من جناحيك.","The wings were a bit of a giveaway."],
+    ["stranger","اسمي آزر.","My name is Azar."],
+    ["qamar","قمر.","Qamar."],
+    ["azar","قمر؟","Qamar?"],
+    ["qamar","هل هناك مشكلة في اسمي؟","Is there something wrong with my name?"],
+    ["azar","لا… بل في المكان الذي سمعت فيه هذا الاسم آخر مرة.","No… It’s where I last heard that name."]
+  ],
+  "glass": [
+    ["qamar","آزر… لماذا لا أرى نفسي؟","Azar… why can’t I see myself?"],
+    ["azar","ابتعدي عن المرآة.","Step away from the mirror."],
+    ["mirror","لقد عادت القمر التي نسيناها.","The moon we forgot has returned."],
+    ["whisper","هل يمكنك سماعي؟","Can you hear me?"],
+    ["azar","قمر، لا تلمسيها!","Qamar, don’t touch it!"]
+  ],
+  "hints": {
+    "meet":[["من أين أتى الصوت؟","Where did the noise come from?"],["تحت النافذة شخص متعب.","Someone is slumped beneath the window."],["اقتربي من الغريب وتحدّثي إليه.","Walk up to the stranger and speak to him."],["افحصي الغريب الجالس تحت النافذة.", "Examine the stranger sitting beneath the window."]],
+    "poem":[["ثمة كلمات تقابل الرموز.","Some words match the symbols."],["افحصي الكتاب قرب المصباح.","Look at the book by the lamp."],["اقرئي السطرين الأخيرين وابحثي عن الشاهد.","Read the last two lines and find the witness."],["افتحي الكتاب القديم إلى يسار الغريب.", "Open the old book to the left of the stranger."]],
+    "path":[
+      ["تتبّعي الضوء من المصباح على اليسار.","Follow the light from the lamp on the left."],
+      ["على اليمين مخرجان فقط. أين يمكن أن يمرّ فرع ثانٍ؟","There are just two outlets on the right. Where can the beam split?"],
+      ["وصلة التفرّع تستقبل الضوء من اليسار. لا تتركي فتحة تواجه إطاراً مغلقاً.","The fork takes light from the left. Keep ports away from sealed edges."],
+      ["عدّي من أعلى اليسار صفاً صفاً. القطعة {tile} تحتاج إلى {turns} من أرباع الدورة باتجاه عقارب الساعة.","Count across from the top left. Give tile {tile} this many quarter turns clockwise: {turns}."]
+    ],
+    "rings":[
+      ["ما الذي كان الجد يحفظه في الساعة؟","What did Grandfather preserve in the clock?"],
+      ["استعيدي تاريخ الرسم، وسمّي الشاهد والتابع من القصيدة.","Recall the date on the drawing. Name the witness and follower from the poem."],
+      ["ابدئي من الخارج. المقابل على الساعة يبعد ستّ ساعات.","Work from the outside in. Opposite points on a clock are six hours apart."],
+      ["اختاري {ring} ثم اضغطي الرقم {hour} على الميناء.","Select {ring}, then press {hour} on the dial."]
+    ],
+    "chest":[["ليست كلّ الصور في القصيدة أزراراً مطلوبة.","Not every image in the poem is part of the answer."],["يحدّد النقش ترتيب الضغط. أعيدي قراءة القصيدة.","The inscription gives the order. Read the poem again."],["تجاهلي العيون النائمة. اختاري بالترتيب المذكور في آخر سطرين.","Ignore the sleeping eyes. Use the last two lines in order."],["اضغطي النجمة ثم القمر.", "Press the star, then the moon."]],
+    "kit":[["ماذا وجدتِ داخل الصندوق؟","What was inside the chest?"],["افحصي الحقيبة ذات الصليب.","Examine the satchel marked with a cross."],["ارجعي إلى الصندوق وخذي الحقيبة.","Return to the chest and take the kit."],["افتحي الصندوق واختاري «خذي الحقيبة».", "Open the chest and choose “Take the kit”."]],
+    "aid":[["تذكّري يد الغريب المرتجفة.","Remember the stranger’s trembling hand."],["الحقيبة معك الآن.","You have the satchel now."],["افحصي الغريب واستخدمي حقيبة الإسعافات.","Examine the stranger and use the first-aid kit."],["اضغطي على الغريب ثم «استخدمي الحقيبة».", "Select the stranger and use the first-aid kit."]],
+    "mirror":[["تغيّر شيء بعد ذكر الاسم.","Something changed when you spoke your name."],["راقبي الضوء على الزجاج.","Watch the light on the glass."],["اقتربي من المرآة في نهاية العلية وافحصيها.","Examine the mirror at the far end of the attic."],["افحصي المرآة على اليمين ثم المسِيها بعد الهمسة.", "Examine the mirror on the right and touch it after the whisper."]]
+  }
+}

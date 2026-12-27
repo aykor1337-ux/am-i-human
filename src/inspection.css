@@ -1,0 +1,169 @@
+/* The magnified painting and the accessible controls share one inspection view. */
+.zoom-veil { background: #060510ca; backdrop-filter: blur(9px); }
+.focusing :is(.pins,.controls,.hud) { visibility:hidden; }
+.panel.closeup {
+  display:grid; grid-template-columns:minmax(0,1.25fr) minmax(350px,1fr);
+  width:min(1130px,95vw); min-height:min(440px,80vh); padding:0; position:relative;
+  border-color:#b69b78; background:#100f1f; isolation:isolate;
+  box-shadow:0 24px 100px #000a; overscroll-behavior:contain;
+}
+.closeup > .round { z-index:4; background:#0b091adb; border:1px solid #d5b28869; }
+.illustration { position:relative; min-height:100%; overflow:hidden; display:grid; place-items:center; background:#0d0b15; }
+.art-frame { position:absolute; inset:0; animation: focus-in .66s cubic-bezier(.18,.75,.24,1) both; }
+.art-frame > img { width:100%; height:100%; display:block; object-fit:cover; }
+.discovery { width:100%; height:100%; display:block; color:#ffe5ab; }
+.stitch { transform-origin:0 0; filter:drop-shadow(0 0 5px #ffcc68); animation:thread-star .55s ease-out both; }
+@keyframes thread-star { from {transform:scale(0)} 55% {transform:scale(1.4)} to {transform:scale(1)} }
+.detail-copy .solid[data-action^="trace-"] { display:flex; margin:15px auto; }
+.illustration:after { content:""; position:absolute; inset:0; box-shadow:inset 0 0 65px #0b071b99; pointer-events:none; }
+.detail-copy { align-self:center; padding:42px clamp(18px,2.8vw,38px) 28px; }
+.detail-copy > .sigil { width:145px; margin-bottom:6px; }
+.detail-copy h2 { margin-bottom:9px; }
+.detail-copy .time { display:block; color:var(--gold); font:2.4rem Georgia,serif; letter-spacing:.09em; margin-block:16px; }
+.detail-copy blockquote { font-size:1.11rem; }
+.verse { white-space:pre-line; }
+.closeup[data-art=clock] .art-frame { inset:auto; width:100%; height:auto; aspect-ratio:764/508; }
+.hands { position:absolute; inset:0; width:100%; height:100%; }
+.closeup[data-art=clock] .illustration { background:linear-gradient(#130f20b0,#130f20b0),url("/assets/inspect/clock.webp") center/cover; }
+.closeup[data-art=clock] .art-frame:after { content:""; position:absolute; inset:0; box-shadow:inset 0 0 24px #0c081b; }
+[data-art=journal] .art-frame:after,[data-art=poem] .art-frame:after,[data-art=window] .art-frame:after {
+  content:""; position:absolute; inset:0; background:radial-gradient(circle at 15% 26%, #ffbe6375, transparent 43%);
+  mix-blend-mode:screen; animation:candle 2.1s infinite alternate;
+}
+[data-art=window] .art-frame:after { background:radial-gradient(circle at 55% 35%,#dcd3ff88,transparent 48%); }
+[data-art=poem] img { filter:sepia(.15) brightness(.85); }
+[data-art=kit] .art-frame { animation: reveal .6s ease-out; }
+[data-art=open-chest] .illustration {
+  background:linear-gradient(135deg,#37202a66,#0b0819bd),url("/assets/backgrounds/attic.webp") 83% 22% / 340% auto;
+}
+[data-art=open-chest] .art-frame { inset:6% 4%; }
+[data-art=open-chest] img { object-fit:contain; filter:drop-shadow(0 10px 15px #080514ed); }
+[data-art=door] img { object-position:62% center; }
+[data-art=mirror] img { object-position:right center; transform:scale(1.65); transform-origin:right 35%; }
+.symbols { display:flex; flex-wrap:wrap; gap:7px; justify-content:center; margin:20px 0; }
+.symbols button { flex-direction:column; border:1px solid #bfa27980; color:var(--gold); border-radius:37px 37px 7px 7px; min-width:52px; padding:13px 7px 8px; background:linear-gradient(#332a38,#171321); }
+.symbols .icon { width:28px; height:28px; }
+.symbols small { font-size:.8rem; }
+.symbols button[aria-pressed=true] { color:#fff3be; background:#563f2e; border-color:#ffe9aa; box-shadow:0 0 16px #ecb96345; transform:translateY(-5px); }
+.symbols button[aria-pressed=true] small:before { content:"① "; }
+.symbols { animation:slide-plate .45s ease-out; }
+@keyframes slide-plate { from { opacity:0; transform:translateY(18px); } }
+.cinema { position:absolute; inset:0; z-index:-1; pointer-events:none; }
+.portal .cinema:before { content:""; position:absolute; z-index:1; inset:0; background:radial-gradient(ellipse 22% 40% at 54% 49%,#87b8ffa1,transparent); animation:candle 1.9s alternate infinite; }
+.portal .cinema:after { content:""; position:absolute; top:51%; left:54%; width:9vmin; aspect-ratio:1; border:2px solid #d7edffb5; border-radius:50%; animation:ripple 3.4s infinite; }
+.upstairs .pin[data-spot=stranger] { margin-top:-18vh; }
+.upstairs .pin[data-spot=stranger] span { top:auto; bottom:100%; }
+.upstairs .pin[data-spot=mirror] .icon { color:#b7ddff; }
+.veil:has(.ending) { overflow:hidden; background:#09071a; animation:none; }
+.veil:has(.ending):before {
+  content:""; position:absolute; inset:0; background:url("/assets/inspect/portal.webp") 52% 45%/cover;
+  opacity:.36; transform:scale(1.85); transform-origin:54% 47%; animation:crossing 1.65s ease-in-out;
+}
+.panel.ending { position:relative; animation:reveal .55s 1.18s both; }
+@keyframes crossing {
+  from { opacity:1; transform:scale(1); }
+  60% { opacity:1; filter:brightness(1.5); }
+  to { opacity:.36; transform:scale(1.85); filter:brightness(1); }
+}
+@keyframes focus-in { from {transform:scale(1.18);filter:brightness(.65)} to {transform:scale(1);filter:brightness(1)} }
+@keyframes candle { from {opacity:.18} to {opacity:.7} }
+@keyframes reveal { from {opacity:.2;transform:scale(.97)} to {opacity:1;transform:scale(1)} }
+@keyframes ripple { from {opacity:0;transform:translate(-50%,-50%) scale(.15)} 20% {opacity:.7} to {opacity:0;transform:translate(-50%,-50%) scale(4.6)} }
+@media (max-width:740px) and (orientation:portrait) {
+  .panel.closeup { display:block; width:100%; }
+  .illustration { height:clamp(160px,31svh,340px); min-height:0; }
+  .detail-copy { padding:13px 16px 18px; }
+  .detail-copy > .sigil { display:none; }
+  .detail-copy .wheels { margin:6px auto; }
+  .detail-copy .wheels output { font-size:32px; }
+  .detail-copy .wheels > div { width:64px; }
+  .closeup[data-art=clock] .art-frame { height:100%; width:auto; }
+}
+@media (orientation:landscape) and (max-height:550px) {
+  .panel.closeup { grid-template-columns:minmax(0,1fr) minmax(275px,1.15fr); min-height:min(330px,85vh); }
+  .detail-copy { padding:17px 15px; }
+  .detail-copy > .sigil { display:none; }
+  .detail-copy h2 { font-size:1.22rem; padding-inline:32px; }
+  .detail-copy .wheels { margin:4px 0; }
+  .detail-copy .actions { margin-top:5px; }
+  .detail-copy .result,.detail-copy .feedback { font-size:.85rem; }
+  .detail-copy .minor,.detail-copy .solid { font-size:.9rem; padding-inline:8px; }
+  .illustration { position:sticky; top:0; min-height:0; height:100%; max-height:calc(100dvh - 30px); }
+  .symbols { margin:8px auto; }
+}
+
+/* Keep large hit areas while offering an overview through the eye. */
+.upstairs .instruction,.upstairs .objective span { display:none; }
+.upstairs .objective { max-width:calc(100% - 157px); }
+.upstairs .hud nav { gap:5px; }
+.upstairs .notes { padding:0 9px; }
+.upstairs .pin:not(:focus-visible,:hover,.near):before { opacity:0; }
+.upstairs .pin:not(:focus-visible,:hover,.near) .icon { width:12px; filter:drop-shadow(0 1px 3px #120910); }
+.upstairs .pin.near:not(:hover,:focus-visible) { opacity:0; }
+.upstairs [data-action=reveal][aria-pressed=true] { color:#ffe9ab; border-color:#ffe9ab; }
+.upstairs .examine { background:#100d20aa; }
+.upstairs .pin[data-spot=stranger] { margin-top:-20vh; }
+.upstairs .pin[data-spot=mirror] { margin-top:7vh; }
+.upstairs .pin[data-spot=poem] { margin-top:-5vh; }
+@media (max-width:500px) {
+  .upstairs .hud nav button { width:44px; height:44px; }
+  .upstairs .notes small { display:none; }
+  .upstairs .objective { padding:3px 6px; }
+}
+.recenter { display:none; }
+.upstairs #game:has(canvas.surveying) + #ui .recenter {
+  display:inline-flex; min-height:48px; border-radius:26px; padding:5px 15px;
+  font-size:.93rem; background:#100d20ec; border:1px solid #d3bb8a9e; color:var(--gold);
+}
+.upstairs #game canvas.surveying { cursor:grab; }
+.upstairs #game canvas:active { cursor:grabbing; }
+
+/* Keep the whole attic visible in the eye view even in a portrait crop. */
+.panorama { display:none; }
+.upstairs .reveal .base:not([inert],.focusing) .panorama {
+  display:grid; grid-template-columns:repeat(5,minmax(0,1fr));
+  position:absolute; z-index:1; inset-inline:0; margin-inline:auto;
+  width:min(94vw,650px); bottom:max(16px,env(safe-area-inset-bottom));
+  background:#0e0b1bf7; border:1px solid #cdac75; border-radius:6px;
+  box-shadow:0 4px 24px #04030abb,inset 0 0 0 3px #7e68473b;
+  animation:reveal .22s ease-out;
+}
+.upstairs .reveal :is(.pins,.controls) { visibility:hidden; }
+.vista {
+  grid-column:1/-1; height:clamp(62px,14vh,128px); overflow:hidden; position:relative;
+  background:url("/assets/backgrounds/attic.webp") center 58% / 100% auto no-repeat;
+  border-radius:5px 5px 0 0; border-bottom:1px solid #cfa5688c;
+}
+.vista i {
+  position:absolute; inset-block:0; left:var(--start); width:var(--span);
+  box-shadow:0 0 0 100vw #0705169e,inset 0 0 0 1.5px #e4ca96;
+}
+.vista .icon {
+  position:absolute; bottom:5px; left:var(--actor); transform:translateX(-50%);
+  color:#fff1b9; padding:3px; width:26px; height:26px; border-radius:50%;
+  background:#211626e6; border:1px solid #ffe4a0;
+}
+.panorama button {
+  position:relative; flex-direction:column; gap:4px; padding:9px 3px;
+  font-size:.88rem; line-height:1.2; overflow-wrap:anywhere; color:#fff0da;
+}
+.panorama button + button { border-left:1px solid #e2bb7842; }
+.panorama button .icon { color:var(--gold); }
+.panorama button:is(:hover,:focus-visible) { background:linear-gradient(#e7b47344,#e7b47309); }
+@media (orientation:portrait) {
+  /* Let the translated objective wrap before placing the overview. */
+  .upstairs .reveal .hud {
+    position:static;
+    margin:max(12px,env(safe-area-inset-top)) max(3vw,env(safe-area-inset-right)) 10px max(3vw,env(safe-area-inset-left));
+  }
+  .upstairs .reveal .base:not([inert],.focusing) .panorama {
+    position:relative; bottom:auto;
+    grid-template-columns:repeat(5,minmax(min-content,1fr));
+  }
+  .panorama button { font-size:min(.82rem,4.45vw); overflow-wrap:normal; }
+}
+@media (max-height:510px) and (orientation:landscape) {
+  .vista { height:44px; }
+  .panorama button { padding-block:4px; font-size:.8rem; }
+  .panorama button .icon { height:17px; }
+}
