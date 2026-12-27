@@ -1,0 +1,94 @@
+.realm-veil { background:#09061999; }
+.realm-panel { width:min(94vw,780px); padding:clamp(12px,2.2vw,26px); border:1px solid #ae865a; background:radial-gradient(ellipse at top,#342438ed,#0b0918 85%); }
+.realm-panel header,.realm-talk header { display:flex; align-items:center; gap:8px; justify-content:space-between; }
+.realm-panel header h2 { margin:0; font-size:1.22rem }
+.realm-panel p,.realm-panel blockquote { font-size:1rem; margin:12px auto; line-height:1.6 }
+.realm-panel b,.realm-talk b,.realm-panel summary,.realm-panel .guide { color:var(--gold); }
+.realm-panel summary { padding:12px;cursor:pointer }
+.realm-panel .actions { display:flex;flex-wrap:wrap; gap:12px;justify-content:center }
+.realm-panel .answer { color:#ffcf8a; margin-block:8px; }
+.realm-talk { position:absolute;inset:0; display:flex; align-items:flex-end; justify-content:center;
+  pointer-events:auto; background:linear-gradient(transparent 18%,#12091b30 40%,#060413ed);padding:3vw; }
+.realm-talk section { width:min(86vw,720px); padding:12px 24px; background:linear-gradient(105deg,#141124fa,#211729fc); border-block:1px solid #d0ab76; box-shadow:0 10px 30px #090311; max-height:75dvh; overflow:auto; position:relative; }
+.realm-talk footer { text-align:end }
+.realm-talk p { margin:4px auto 12px; line-height:1.6; }
+.realm-face { width:min(30vw,348px);height:min(67dvh,475px);background:top center/cover no-repeat; mask-image:linear-gradient(black 67%,transparent); animation:sway 3.2s ease-in-out infinite alternate; }
+.realm-face.atlas { background-size:200% auto; background-position:0 0; aspect-ratio:1; height:auto; }
+.realm-face.bern { background-size:100% auto; }
+@keyframes sway { to{translate:0 -5px} }
+@media(max-width:680px) and (orientation:portrait){
+  .realm-talk { flex-direction:column;align-items:center;justify-content:flex-end; }
+  .realm-talk section { width:100%;padding:10px 15px; }
+  .realm-face { width:50vw;height:30dvh;margin-bottom:-28px; }
+}
+.masks,.fragments { display:flex;gap:6px;justify-content:center;margin:12px auto; }
+.masks button,.fragments button { flex-direction:column;flex:1; background:linear-gradient(#24182c,#151120);border:1px solid #937455;border-radius:60px 60px 6px 6px;padding:6px 3px; font-size:.94rem; }
+.masks i { width:min(13vw,86px); aspect-ratio:1;background:url(/assets/house/clock-0.webp) var(--face) 51% / 1300% auto; border:2px solid #b89765;border-radius:50%; }
+.masks span { min-height:2.8em; }
+.masks b { border-top:1px solid #a58864;padding:8px; }
+.gear-bed { position:relative; margin:7px 0; height:clamp(160px,32vw,328px); background:linear-gradient(#090616dd,#100818cf),url(/assets/house/clock-1.webp) center/cover;border-block:2px solid #755337 }
+.gear-bed .wheel { position:absolute;top:44%;width:var(--size); aspect-ratio:1;transform:translate(-50%,-50%); }
+.wheel svg { width:100%; fill:#805637;stroke:#ffc879; stroke-width:1.2;filter:drop-shadow(1px 4px 4px black) }
+.mesh .wheel svg { fill:#b88443;stroke:#fff1b6 }
+.wheel small { position:absolute;white-space:nowrap; top:calc(50% + clamp(56px,12vw,124px)); background:#110d1c; font-size:clamp(12px,2vw,18px) }
+.fragments { flex-wrap:wrap; }
+.fragments button { border-radius:6px; flex:1 1 110px; padding:10px }
+.fragments button[aria-pressed=true] { outline:2px solid var(--gold); background:#5c3930; }
+.house .pin:not(:focus-visible,:hover,.near) .icon { width:22px;filter:drop-shadow(0 1px 3px black); }
+.house .pin:not(.near):before { opacity:.85 }
+.house .objective small {display:block;color:var(--gold);font-size:.8rem}
+.house .panorama button {font-size:min(.84rem,3.9vw);overflow-wrap:anywhere}
+@media(max-width:520px){.house .objective small {display:none}}
+.folio { display:grid; grid-template-columns:repeat(var(--cols),minmax(0,1fr));gap:clamp(2px,1vw,9px);margin:16px auto; }
+.folio button {flex-direction:column;min-height:110px;padding:8px 3px;overflow-wrap:anywhere;
+  border:1px solid #c6ae78;box-shadow:inset 0 0 0 3px #2a1526,inset 0 0 0 4px #c5a67471;
+  background:radial-gradient(ellipse at bottom,#402d49,#151529);border-radius:20px 20px 3px 3px;
+  line-height:1.3; font-size:clamp(13px,2.5vw,1rem); }
+.folio small {color:var(--gold);font:15px Georgia;border-bottom:1px solid;padding:0 5px 3px;}
+.folio button[aria-pressed=true]{outline:2px solid #ffe3a2;transform:translateY(-5px);background:#614432;}
+.folio button:hover{border-color:#fff3bf;}
+.house .panorama {grid-auto-columns:1fr;}
+.realm-face.eileen {background-position:center top;}
+.realm-panel header button {white-space:nowrap;flex:none}
+@media(max-width:480px){
+ .realm-panel header button {font-size:0;gap:0;min-width:44px;}
+ .realm-panel header button svg {width:22px}
+ .realm-panel header h2 {font-size:1rem}
+ .house .panorama button { min-width:0; }
+}
+.planks {display:flex;gap:4px;padding-block:12px;justify-content:center;background:linear-gradient(#06151788,#0e1719af),url(/assets/house/forest-0.webp) center/cover}
+.planks>div{width:31%;display:grid;gap:12px}
+.planks button:first-child {min-height:105px;flex-direction:column;color:#f9e6c3;border-block:3px double #d4aa6e;
+background:repeating-linear-gradient(178deg,#301918,#593323 7px,#38251c 9px);box-shadow:0 6px 6px black}
+.planks button span {font-size:1.1rem}
+.planks [aria-pressed=true]{outline:2px solid var(--gold);translate:0 -6px}
+.planks button.solid {padding-inline:3px;background:#151221}
+.trail {position:relative;isolation:isolate;display:grid;grid-template-columns:repeat(4,1fr);width:min(100%,380px);aspect-ratio:1;margin:12px auto;
+  background:linear-gradient(#041412aa,#091314d1),url(/assets/house/forest-0.webp) center/cover}
+.trail svg{position:absolute;inset:0;width:100%;z-index:-1}
+.trail button{position:relative;border:1px solid #dfbf8d55;font-size:.85rem;text-shadow:0 2px 3px black}
+.trail button small{position:absolute;left:5px;top:4px;font:12px Georgia}
+.trail button.lit{background:radial-gradient(#674621 10%,#b0702644 68%);box-shadow:inset 0 0 16px #ffbb554a;color:#fff6a8}
+.realm-face.reflection { filter:grayscale(1) brightness(1.6);transform:scaleX(-1) }
+.mirrors{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin-block:14px}
+.mirrors button:first-child{width:100%;min-height:145px;border:4px double #e9b569;border-radius:50%;
+ background:linear-gradient(#210d207d,#150929d9),url(/assets/house/theatre-0.webp) center/600%;padding:8px;
+ flex-direction:column;font-size:.9rem}
+.mirrors .solid{font-size:1.3rem;margin-top:7px}
+.pillars{position:relative;width:min(94%,390px);aspect-ratio:1;margin:16px auto;background:radial-gradient(#f98884 1%,#ab23348c 13%,transparent 34%),repeating-radial-gradient(transparent 0 16%,#e9b56966 16% 16.4%,transparent 17% 21%);border-radius:50%;border:1px solid #d5915b}
+.pillars.awake {box-shadow:inset 0 0 46px #f9c26991}
+.pillars button {position:absolute;left:calc(50% + 39% * sin(var(--i)*60deg));top:calc(50% - 38% * cos(var(--i)*60deg));translate:-50% -50%;width:32%;min-height:56px;flex-direction:column;gap:2px;background:#1d1326;border:1px solid #ca9554;border-radius:15px;font-size:clamp(13px,3vw,18px);overflow-wrap:anywhere}
+.pillars small,.mirrors small {color:#ffd992}
+.pillars [aria-pressed=true],.mirrors [aria-pressed=true]{outline:2px solid #ffce78;box-shadow:0 0 20px #ffe2a8a3}
+.statues {display:flex;flex-wrap:wrap;gap:7px;justify-content:center;margin-block:12px}
+.statues span{min-width:70px; flex:1;color:#ffedc5; font-size:.85rem}
+.statues i{display:block; width:65px;height:87px;margin:auto;border-radius:42px 42px 0 0;
+  background:url(/assets/house/tower-0.webp) var(--pos) 70% / 1720% auto; border:1px solid #b6915f}
+.final-seals {width:min(87%,420px); margin:40px auto}
+.final-seals>div{position:absolute;left:calc(50% + 40% * sin(var(--i)*72deg));top:calc(50% - 40% * cos(var(--i)*72deg));translate:-50% -50%;width:37%;display:grid}
+.final-seals button{position:static;translate:none;width:100%;min-height:44px;padding:2px;font-size:clamp(12px,3.2vw,17px)}
+.final-seals .solid {color:#ffde9a;border-color:#cca064;background:#4c3028}
+.decision {background:linear-gradient(#141124b8,#0d0b17dc);pointer-events:auto}
+.decision .menu {width:100%;max-width:none;margin:12px auto}
+.decision .menu button{width:100%;padding:12px 8px;margin-block:4px}
+.returned {background:linear-gradient(#170f2540,#070612a8),url(/assets/backgrounds/bedroom.webp) center/cover}

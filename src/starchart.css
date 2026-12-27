@@ -1,0 +1,42 @@
+.constellation {
+  --head:26px; display:grid; grid-template-columns:repeat(5,1fr); position:relative; isolation:isolate;
+  margin:10px auto; max-width:390px; width:100%; border:1px solid #a98360; border-radius:5px;
+  color:#f2d895; background:linear-gradient(#181223e6,#162445ae),url(/assets/inspect/valley.webp) center/cover;
+}
+.constellation > div { display:grid; grid-template-rows:var(--head) repeat(3,1fr); }
+.constellation b { font:16px/var(--head) Georgia,serif; border-bottom:1px solid #c79b6057; }
+.constellation > div + div { border-left:1px dashed #c8af8945; }
+.constellation > svg { pointer-events:none; position:absolute; top:var(--head); width:100%; height:calc(100% - var(--head)); z-index:-1; }
+.constellation > svg path { fill:none; stroke:#ffe9a8; stroke-width:2; }
+.constellation .icon { width:18px; height:auto; }
+.constellation span { line-height:26px; height:26px; font-weight:bold; }
+.punched { box-shadow:inset 0 0 28px #070410; }
+.punched button { min-height:46px; position:relative; width:100%; }
+.punched button::before {
+  content:""; position:absolute; width:19px; height:19px; border-radius:50%; background:#130d1d;
+  border:1px solid #dcc097aa; box-shadow:inset 0 3px 6px #000,0 1px 1px #fff3; z-index:-1;
+}
+.punched button:hover::before { border-color:white; }
+.punched button[aria-pressed=false] .icon { opacity:.25; width:10px; }
+.punched button[aria-pressed=true] .icon { width:26px; filter:drop-shadow(0 0 5px #ffc85f); animation:thread-star .38s; transform-origin:center; }
+.punched button[aria-pressed=true]::before { width:34px; height:34px; border:1px solid #e1c48a; }
+.study { margin:12px auto; border-block:1px solid var(--edge); color:var(--gold); }
+.study summary { line-height:1.4; padding:10px 4px; min-height:44px; }
+.study p { font-size:.92rem; }
+[data-art=drawing].exposed .art-frame:after {
+  content:""; position:absolute; inset:0;
+  background:radial-gradient(ellipse at 49% 30%,#ffdfa495,transparent 62%);
+  mix-blend-mode:screen; animation:develop 1.3s ease-out both;
+}
+@keyframes develop { from {opacity:0} 36% {opacity:1} to {opacity:.23} }
+.working .hint-zone,.detail-copy .hint-zone { margin:4px auto; }
+.detail-copy .hint-zone .feedback:not(:empty) { padding-bottom:12px; }
+.panel.closeup[data-art=drawing] .detail-copy > .sigil { display:none; }
+.panel.closeup[data-art=drawing] .detail-copy { padding-block:16px; }
+.panel.closeup[data-art=drawing] .detail-copy h2 { padding-inline:28px; }
+[data-art=drawing] .illustration { background:url("/assets/inspect/drawing.webp") center/cover; }
+[data-art=drawing] .art-frame { backdrop-filter:blur(6px); background:#13082591; }
+[data-art=drawing] .art-frame img { object-fit:contain; }
+@media (max-width:740px) and (orientation:portrait) {
+  .panel.closeup[data-art=drawing] .illustration { height:21svh; }
+}

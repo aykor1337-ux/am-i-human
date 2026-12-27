@@ -1,0 +1,74 @@
+{
+  "id": "chapter-1",
+  "title": { "ar": "البيت الذي لا يعرف الصباح", "en": "The House Without Morning" },
+  "scenes": {
+    "bedroom": {
+      "title": { "ar": "غرفة قمر", "en": "Qamar’s room" },
+      "hotspots": [
+        {"id":"bed", "x":232, "y":638, "w":360, "h":198},
+        {"id":"journal", "x":563, "y":571, "w":226, "h":184},
+        {"id":"window", "x":1010, "y":324, "w":474, "h":536},
+        {"id":"clock", "x":1415, "y":267, "w":155, "h":346},
+        {"id":"drawing", "x":1592, "y":405, "w":165, "h":285},
+        {"id":"attic-door", "x":1805, "y":505, "w":206, "h":480}
+      ],
+      "intro": [
+        {"ar":"يقولون إن الشمس تمنح الحياة لكل شيء. لكنني لم أفهم يوماً لماذا كان عليّ الاختباء منها.","en":"They say the sun gives life to everything. I never understood why I had to hide from it."},
+        {"ar":"الساعة الثانية عشرة وسبع دقائق. الجميع نائمون، والعالم أخيراً أصبح لي.","en":"Seven minutes past midnight. Everyone’s asleep, and at last the world is mine."},
+        {"ar":"هناك ملايين النجوم... ومن المستحيل أن تكون كلها وحيدة.","en":"Millions of stars out there… They can’t all be lonely."},
+        {"ar":"ما هذا؟ قط؟","en":"What was that? A cat?","cue":"thud"},
+        {"ar":"القطط لا تسقط بهذه الطريقة... على ما أعتقد.","en":"Cats don’t usually land like that… I think."}
+      ],
+      "door": {"ar":"جدي كان يحب الألغاز. يبدو أنه لم يغيّر عاداته حتى بعد رحيله.","en":"Grandfather loved puzzles. Seems he’s still up to his old tricks, even now."},
+      "unlocked": {"ar":"إذن لم تكن الساعة معطلة... لقد تركها جدي هكذا عن قصد.","en":"So the clock wasn’t broken after all… Grandfather left it like that on purpose."},
+      "journal": {"ar":"«ليست الساعة ما يفتح الأبواب، بل ما نحتفظ به منها».","en":"“What opens doors isn’t the hour itself. It’s what we keep of it.”"},
+      "drawing": {"ar":"«أول ليلة شاهدنا فيها النجوم معاً. اليوم 12، الشهر 7».","en":"“The first night we watched the stars together. Day 12, month 7.”"}
+    }
+  },
+  "puzzles": {
+    "grandfather-clock": {
+      "title": {"ar":"الساعة التي تكذب","en":"The Clock That Lies"},
+      "date": [12,7],
+      "clues": ["clock", "journal", "drawing"],
+      "sky": [0,2,-1,1,2],
+      "hints": {
+        "clock": [
+          {"ar":"متى سمعت قمر الدويّ؟","en":"When did Qamar hear the crash?"},
+          {"ar":"قارني ما رأيتِه في الرسم بساعة الحائط.","en":"Compare the drawing with the wall clock."},
+          {"ar":"احتفظ الجد بلحظة معينة على وجه الساعة.","en":"Grandfather preserved one particular moment on the dial."},
+          {"ar":"افحصي الساعة المعلّقة إلى يسار الرسم.","en":"Examine the wall clock just left of the drawing."}
+        ],
+        "journal": [
+          {"ar":"أيّ جانب من الورقة كان الجد يرسم عليه؟","en":"Which view was Grandfather trying to draw?"},
+          {"ar":"ابحثي عن تعليق بخط يده قرب المصباح.","en":"Look by the lamp for a note in his handwriting."},
+          {"ar":"تصف المفكرة كيف انتقلت السماء إلى الورق.","en":"The journal explains how the sky made it onto the page."},
+          {"ar":"افتحي مفكرة الجد على المكتب واقرئي هامشها.","en":"Open Grandfather’s journal on the desk and read the margin."}
+        ],
+        "window": [
+          {"ar":"ماذا كانت قمر تراقب قبل الدويّ؟","en":"What was Qamar watching before the crash?"},
+          {"ar":"قارني النجوم فوق القرية بثقوب الورقة.","en":"Compare the stars over the village with the holes in the paper."},
+          {"ar":"لكل عمود نجمة، حتى خلف السحاب.","en":"Each column has a star, even behind the cloud."},
+          {"ar":"افحصي النافذة. ستحتفظ قمر بمواضع النجوم في المذكرات.","en":"Inspect the window. Qamar will sketch the positions in her notebook."}
+        ],
+        "bed": [
+          {"ar":"ربما بقي أثر للنجمة الغائبة في الغرفة.","en":"The hidden star may have left a trace indoors."},
+          {"ar":"أيّ شيء في الغرفة يحمل نجوماً من خيط؟","en":"Where in the room are stars made of thread?"},
+          {"ar":"عقدتان على الغطاء تربطان نجمتين على الارتفاع ذاته.","en":"Two knots on the quilt link stars at the same height."},
+          {"ar":"افحصي السرير لتعرفي أي نجمة تشارك الثالثة صفّها.","en":"Examine the bed to see which star shares the third star’s row."}
+        ],
+        "drawing": [
+          {"ar":"السماء فوق القرية. ماذا تحتها؟","en":"The sky is above the village. What lies below it?"},
+          {"ar":"أكملي الفراغ من التطريز ثم تذكّري هامش المفكرة.","en":"Fill the gap from the embroidery, then recall the journal margin."},
+          {"ar":"انعكاس الماء يبدّل الأعلى والأسفل فقط. لا تغيّري الأعمدة.","en":"Water swaps top and bottom. Keep each star in its own column."},
+          {"ar":"ضعي نجمة العمود {n} في {row}.","en":"Move the star in column {n} to the {row}."}
+        ],
+        "lock": [
+          {"ar":"أيّ ذكرى أراد الجد أن يحفظها؟","en":"Which memory did Grandfather want to keep?"},
+          {"ar":"قارني الوقت بتاريخ أول ليلة في الرسم.","en":"Compare the time with the date of the first night."},
+          {"ar":"لليوم قرصان وللشهر قرص واحد. ابدئي من اليسار.","en":"Read from the left. Two wheels for the day, one for the month."},
+          {"ar":"اضبطي الأقراص من اليسار على 1 ثم 2 ثم 7. جرّبي القفل.","en":"Set the wheels from the left to 1, then 2, then 7. Try the lock."}
+        ]
+      }
+    }
+  }
+}

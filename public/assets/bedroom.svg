@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" role="img" aria-label="غرفة قمر ليلاً">
+  <defs>
+    <linearGradient id="wall" x2="0" y2="1"><stop stop-color="#25293d"/><stop offset="1" stop-color="#171b2a"/></linearGradient>
+    <linearGradient id="floor" x2="0" y2="1"><stop stop-color="#443745"/><stop offset="1" stop-color="#211f2c"/></linearGradient>
+    <linearGradient id="moonlight" x2="1" y2="1"><stop stop-color="#8eb9dd" stop-opacity=".38"/><stop offset="1" stop-color="#91a5d9" stop-opacity="0"/></linearGradient>
+    <radialGradient id="lamp"><stop stop-color="#f5cb91" stop-opacity=".45"/><stop offset="1" stop-color="#f5cb91" stop-opacity="0"/></radialGradient>
+    <filter id="soft"><feGaussianBlur stdDeviation="18"/></filter>
+    <pattern id="wood" width="150" height="42" patternUnits="userSpaceOnUse"><path d="M0 41H150M70 0v41" stroke="#a17d77" stroke-opacity=".16"/><path d="M15 8h30m43 20h44" stroke="#f1b798" stroke-opacity=".08"/></pattern>
+  </defs>
+  <rect width="1200" height="750" fill="url(#wall)"/>
+  <path d="M0 590 1200 560v190H0Z" fill="url(#floor)"/><path d="M0 590 1200 560v190H0Z" fill="url(#wood)"/>
+  <path d="M0 0h58v750H0zM1145 0h55v750h-55z" fill="#111522" opacity=".72"/>
+  <ellipse cx="290" cy="250" rx="260" ry="240" fill="url(#lamp)" filter="url(#soft)"/>
+  <!-- Tall window and moonlit curtains -->
+  <path d="M765 60h300v335H765z" fill="#10182c" stroke="#827b8e" stroke-width="11"/>
+  <path d="M778 72h274v310H778z" fill="#26344f"/>
+  <circle cx="963" cy="146" r="39" fill="#e1d7c4"/><circle cx="978" cy="132" r="37" fill="#26344f"/>
+  <g fill="#eee3d2" opacity=".76"><circle cx="835" cy="131" r="2"/><circle cx="1020" cy="206" r="2.5"/><circle cx="877" cy="239" r="2"/><circle cx="996" cy="286" r="2"/><circle cx="814" cy="319" r="1.7"/><circle cx="930" cy="103" r="1.5"/></g>
+  <path d="M765 60q45 40 25 340h-25zm300 0q-43 38-24 340h24z" fill="#66556a"/><path d="M790 392 1060 392 1135 600 683 600Z" fill="url(#moonlight)"/>
+  <path d="M900 60v335m-135-170h300" stroke="#898397" stroke-width="7" opacity=".8"/>
+  <!-- framed star map -->
+  <rect x="112" y="102" width="180" height="215" rx="3" fill="#302b3b" stroke="#aa907c" stroke-width="8"/>
+  <rect x="127" y="117" width="150" height="185" fill="#172138"/>
+  <g stroke="#dbc9b0" stroke-width="1.4" opacity=".8"><path d="m155 160 52 29 35-43m-87 72 47-25 43 41m-77 24 40-40 30 30"/></g>
+  <g fill="#fff0cf"><circle cx="155" cy="160" r="3"/><circle cx="207" cy="189" r="3"/><circle cx="242" cy="146" r="3"/><circle cx="155" cy="218" r="3"/><circle cx="202" cy="193" r="3"/><circle cx="245" cy="234" r="3"/><circle cx="168" cy="258" r="3"/><circle cx="208" cy="218" r="3"/><circle cx="238" cy="248" r="3"/></g>
+  <!-- Desk, stacked books and lamp -->
+  <path d="M75 485h445v34H75z" fill="#5b4145"/><path d="M98 519h24v147H98zm373 0h24v147h-24z" fill="#392f39"/>
+  <path d="M126 469h110v17H126z" fill="#a3615c"/><path d="M142 447h128v19H142z" fill="#d0a779"/><path d="M126 424h98v20h-98z" fill="#75698a"/>
+  <path d="M338 477v-92m-40 15q39-65 80 0z" fill="#d5b28b"/><path d="M314 476h50v8h-50z" fill="#887568"/>
+  <ellipse cx="340" cy="422" rx="125" ry="130" fill="url(#lamp)"/>
+  <path d="M268 486q58-39 118 0v35H268z" fill="#262433" stroke="#82798b" stroke-width="4"/>
+  <path d="M281 494q45-22 91 0" fill="none" stroke="#c7a884" stroke-width="2" opacity=".55"/>
+  <!-- Bed and quilt -->
+  <path d="M640 522h455v46H640z" fill="#4b4056"/><path d="M658 567h435v125H658z" fill="#262535"/>
+  <path d="M672 571q105-42 201 0v110H672z" fill="#6b5268"/><path d="M874 571q113-42 207 0v110H874z" fill="#55445e"/>
+  <path d="M680 589h178m-178 21h178m35-21h177m-177 21h177" stroke="#c4a4a2" stroke-opacity=".18" stroke-width="2"/>
+  <!-- Rug, dust motes, quiet details -->
+  <ellipse cx="515" cy="690" rx="300" ry="34" fill="#8c6571" opacity=".16"/>
+  <path d="M235 681q270 44 560 0" fill="none" stroke="#c39f94" stroke-opacity=".24" stroke-width="2"/>
+  <g fill="#ead4ae" opacity=".45"><circle cx="570" cy="236" r="2"/><circle cx="695" cy="188" r="1.5"/><circle cx="540" cy="340" r="1.5"/><circle cx="741" cy="459" r="2"/></g>
+  <rect width="1200" height="750" fill="#111426" opacity=".1"/>
+</svg>
